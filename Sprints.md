@@ -20,4 +20,4 @@ Enter your sprint here:
 * Main Contact: [Sprinter Lead](mailto:sprinterlead@mailinator.com)
 * Interested in sprinting on This Project? Add your name:
 * [Sprinter One](mailto:sprinterone@mailinator.com)
-* Sprint tasks / issues list:  https://github.com/pyconca/2015-wiki/
+* Sprint tasks / issues list:  https://github.com/pyconca/2017-wiki/
