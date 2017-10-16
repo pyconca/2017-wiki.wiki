@@ -13,3 +13,11 @@ Enter your sprint here:
 - encourage people to add their names to your sprint
 
 # Projects
+
+## Your project name here!
+
+* [Project Link](http://pycon.ca/)
+* Main Contact: [Sprinter Lead](mailto:sprinterlead@mailinator.com)
+* Interested in sprinting on This Project? Add your name:
+* [Sprinter One](mailto:sprinterone@mailinator.com)
+* Sprint tasks / issues list:  https://github.com/pyconca/2015-wiki/
