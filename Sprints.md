@@ -1,4 +1,4 @@
-### PyCon Canada 2017 Sprints - November 20th to 21st
+### PyCon Canada 2017 Sprints - 20-21 November
 
 PyCon Canada Development Sprints is a day of intensive learning and development on an open source project of your choice, in a team environment. It's a time to come together with colleagues, old and new, to share what you've learned and apply it to an open source project.
 
