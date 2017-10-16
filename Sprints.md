@@ -14,10 +14,14 @@ Enter your sprint here:
 
 # Projects
 
-## Your project name here!
+## Template
 
-* [Project Link](http://pycon.ca/)
+```
+## My Awesome Project
+
+* <https://github.com/my/awesome-project>
 * Main Contact: [Sprinter Lead](mailto:sprinterlead@mailinator.com)
 * Interested in sprinting on This Project? Add your name:
 * [Sprinter One](mailto:sprinterone@mailinator.com)
-* Sprint tasks / issues list:  https://github.com/pyconca/2017-wiki/
+* Sprint tasks / issues list:  https://github.com/my/awesome-project/issues
+```
