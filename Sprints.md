@@ -25,3 +25,7 @@ Enter your sprint here:
 * [Sprinter One](mailto:sprinterone@mailinator.com)
 * Sprint tasks / issues list:  https://github.com/my/awesome-project/issues
 ```
+
+## Not Sure Yet (but I want to sprint)
+* Interested in sprinting, but not sure about a project? Add your name:
+   - [François Leblanc](https://github.com/leblancfg)
