@@ -30,6 +30,6 @@ Enter your sprint here:
 
 * Interested in sprinting, but not sure about a project? Add your name:
    - [François Leblanc](https://github.com/leblancfg)
-   - [Ian Flores] (https://github.com/ian-flores)
+   - [Ian Flores](https://github.com/ian-flores)
        - I would like to work on something related to Data Science or Machine Learning. 
    - [Myles Braithwaite](https://github.com/myles)
