@@ -13,6 +13,14 @@ Enter your sprint here:
 - encourage people to add their names to your sprint
 
 # Projects
+## Userspace and kernel space tracing for Python applications
+Being a developer of tracing tools, I would like to discuss how tracing tools are used in Python development environments. We could could go over use-cases and see how userspace and kernel tracing could be helpful.
+* <https://github.com/lttng/lttng-tools>
+* <https://github.com/lttng/lttng-ust>
+* <https://github.com/efficios/babeltrace>
+* Main Contact: [Francis Deslauriers](mailto:fdeslaur@gmail.com)
+* Interested in sprinting on This Project? Add your name:
+
 
 ## Template
 
