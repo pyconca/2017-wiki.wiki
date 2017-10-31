@@ -3,3 +3,94 @@
 The tutorials at PyCon Canada have a limited capacity of up to 50 people. If you're interested in attending one of the PyCon Canada tutorials, **please sign-up in advance below**. Note that you must already have a ticket to [PyCon Canada 2017](https://2017.pycon.ca/) to attend.
 
 We will also be using this list to send out any tutorial requirements (things that you should have installed on your laptop before arriving at the tutorial).
+
+---
+
+## [Writing tests that write themselves](https://2017.pycon.ca/schedule/8/)
+
+### David Kua
+
+### Saturday, November 18th, 2017 at 11:10 a.m.
+
+Property-based testing is a powerful method of generating test cases from properties of your code. With a few lines of code you can have tests that create and test hundreds of examples and can catch edge cases in your code that you weren't even aware of. Originally only available for Haskell developers via the QuickCheck library, property-based tests can now be written in a variety of languages including Python. In this tutorial you will learn about the basics of property-based testing and how to get started writing property-based tests using the Python library Hypothesis. You will also learn how to add and use property-based tests alongside other tests in your existing codebases.
+
+### Software requirements:
+
+To follow along, attendees will need working knowledge of Python and a laptop with Python 2.7+, pytest, and Hypothesis.
+
+### Add your name here:
+
+* Replace this
+
+---
+
+## [Python can do that? Building cross-platform graphical tools for Android and iOS with Kivy](https://2017.pycon.ca/schedule/16/)
+
+### Stephen Astels
+
+### Saturday, November 18th, 2017 at 2:20 p.m.
+
+As developers at Learn Leap Fly, we have been using Python and Kivy to make innovative educational apps that run on Android and iOS devices. Along the way we have had to create tools to help us, for example, manage our library of sound and graphics assets. The Kivy library let us quickly create graphical tools for whatever task we needed to solve. We could then deploy them on Android and iOS for our team members for whom the instruction “You’ll need to pip install ...” would seem like gibberish.
+
+In this tutorial we will describe our experiences with Kivy, with a focus on rapid tool development, and guide the audience through the creation of a simple multi-platform graphical tool.
+
+### Add your name here:
+
+* Replace this
+
+---
+
+## [Simple made easy 2: a new infrastructure for microservices](https://2017.pycon.ca/schedule/22/)
+
+### Steve Jackson
+
+### Sunday, November 19th, 2017 at 11:50 a.m.
+
+This tutorial illustrates how self-trained “citizen programmers” can employ Python to create exactly the Microservices they need and want. This empowers the stakeholders, and eases many of the cultural problems that so often bring conflict in software development work. The DSI methodology is inherently Agile, because it naturally supports the 12 Principles (without scrums, kanbans, standups, or micro-managing) DSI systems can be built so as to expose just a tiny attack surface. Disaster recovery based on immutable data storage can be engineered into each design. DSI is ideal for IoT data sources. Development of the microservices can proceed in parallel, in remote shops. Late-arriving change orders are not disruptive.
+
+### Add your name here:
+
+* Replace this
+
+---
+
+## [Matplotlib custom tools universe](https://2017.pycon.ca/schedule/34/)
+
+### Federico Ariza
+
+### Sunday, November 19th, 2017 at 1:55 p.m.
+
+#### The tool API
+
+* Discover the new *ToolManager* capabilities and how does it handle tools.
+* Explore tool classes and see how easy is to create new tools to handle your specific needs
+
+#### The work
+
+We will not go to the moon (only 60 minutes), but you will do the basics so you can go on your own.
+
+* Remove the clutter from the plot Toolbar and customize it to fit your needs (or my needs since I'm the one teaching).
+* Create a tool to toggle legend visibility
+* Add a tool for line color changing
+* What about a tool for hiding/showing different lines?
+* Get you started with your own tools
+
+### Add your name here:
+
+* Replace this
+
+---
+
+## [Thinking in GraphQL with Python](https://2017.pycon.ca/schedule/19/)
+
+### Mafinar Khan
+
+### Sunday, November 19th, 2017 at 3:40 p.m.
+
+GraphQL is a query language that facilitates data centric communication between clients and servers. It is designed to be language agnostic, and there is one or more implementations of it in almost all major languages. In this tutorial, I will focus on API designining with GraphQL through Python.
+
+I would start off with introducing the concept of GraphQL, why was it made and what are the more natural type of problems it tries to solve. It will be followed by presentation of some minor use cases and how an API designer would go on thinking about the design. How Python and GraphQL come together and an introduction to the Graphene work-flow will precede the longest part of the tutorial, developing a real life Asset Tracking API with Django and Graphene. I had created RESTful asset tracking systems with Django few years back. I intend to create a similar and simplified version through GraphQL and explain every step along the way, with relevant and neutral experience comparisons when needed. My main focus will be on three "How to"-s in descending order of emphasis: i) How to Think, ii) How to Create, iii) How to Test.
+
+### Add your name here:
+
+* Replace this
