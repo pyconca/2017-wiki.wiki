@@ -33,6 +33,8 @@ To follow along, attendees will need working knowledge of Python and a laptop wi
 As developers at Learn Leap Fly, we have been using Python and Kivy to make innovative educational apps that run on Android and iOS devices. Along the way we have had to create tools to help us, for example, manage our library of sound and graphics assets. The Kivy library let us quickly create graphical tools for whatever task we needed to solve. We could then deploy them on Android and iOS for our team members for whom the instruction “You’ll need to pip install ...” would seem like gibberish.
 
 In this tutorial we will describe our experiences with Kivy, with a focus on rapid tool development, and guide the audience through the creation of a simple multi-platform graphical tool.
+### Software requirements
+TBD
 
 ### Add your name here:
 
@@ -47,6 +49,8 @@ In this tutorial we will describe our experiences with Kivy, with a focus on rap
 ### Sunday, November 19th, 2017 at 11:50 a.m.
 
 This tutorial illustrates how self-trained “citizen programmers” can employ Python to create exactly the Microservices they need and want. This empowers the stakeholders, and eases many of the cultural problems that so often bring conflict in software development work. The DSI methodology is inherently Agile, because it naturally supports the 12 Principles (without scrums, kanbans, standups, or micro-managing) DSI systems can be built so as to expose just a tiny attack surface. Disaster recovery based on immutable data storage can be engineered into each design. DSI is ideal for IoT data sources. Development of the microservices can proceed in parallel, in remote shops. Late-arriving change orders are not disruptive.
+### Software requirements
+TBD
 
 ### Add your name here:
 
@@ -74,6 +78,8 @@ We will not go to the moon (only 60 minutes), but you will do the basics so you 
 * Add a tool for line color changing
 * What about a tool for hiding/showing different lines?
 * Get you started with your own tools
+### Software requirements
+TBD
 
 ### Add your name here:
 
@@ -90,6 +96,8 @@ We will not go to the moon (only 60 minutes), but you will do the basics so you 
 GraphQL is a query language that facilitates data centric communication between clients and servers. It is designed to be language agnostic, and there is one or more implementations of it in almost all major languages. In this tutorial, I will focus on API designining with GraphQL through Python.
 
 I would start off with introducing the concept of GraphQL, why was it made and what are the more natural type of problems it tries to solve. It will be followed by presentation of some minor use cases and how an API designer would go on thinking about the design. How Python and GraphQL come together and an introduction to the Graphene work-flow will precede the longest part of the tutorial, developing a real life Asset Tracking API with Django and Graphene. I had created RESTful asset tracking systems with Django few years back. I intend to create a similar and simplified version through GraphQL and explain every step along the way, with relevant and neutral experience comparisons when needed. My main focus will be on three "How to"-s in descending order of emphasis: i) How to Think, ii) How to Create, iii) How to Test.
+### Software requirements
+TBD
 
 ### Add your name here:
 
