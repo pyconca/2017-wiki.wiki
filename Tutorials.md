@@ -21,6 +21,7 @@ To follow along, attendees will need working knowledge of Python and a laptop wi
 ### Add your name here:
 
 * Danial Gagne
+* Ke Sun
 * Replace this
 
 ---
@@ -111,3 +112,4 @@ Anyone with the knowledge of Python and web development with it would feel comfo
 ### Add your name here:
 
 * Mafinar R Khan
+* Ke Sun
