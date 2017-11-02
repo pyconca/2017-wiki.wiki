@@ -20,6 +20,7 @@ To follow along, attendees will need working knowledge of Python and a laptop wi
 
 ### Add your name here:
 
+* Danial Gagne
 * Replace this
 
 ---
@@ -38,6 +39,7 @@ TBD
 
 ### Add your name here:
 
+* Danial Gagne
 * Replace this
 
 ---
