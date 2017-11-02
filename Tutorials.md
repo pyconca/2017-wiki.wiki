@@ -103,7 +103,7 @@ I would start off with introducing the concept of GraphQL, why was it made and w
 * A system with Python 2.7+ and pip
 * We will be installing the following libraries during the tutorial
     - Django
-    - django-graphene
+    - graphene-django
 * `[Optional]` This tutorial will focus on back-end API, but there will be an implementation of an accompanying SPA that leverages that API. If you wish to run it, then you'd need to have NodeJS and NPM installed. This is not required for the code-along, only if you're curious and want to do a quick run.
 
 ### Add your name here:
