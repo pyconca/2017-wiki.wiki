@@ -23,6 +23,7 @@ To follow along, attendees will need working knowledge of Python and a laptop wi
 * Danial Gagne
 * Ke Sun
 * Mafinar Khan
+* Steven Seguin
 * Replace this
 
 ---
