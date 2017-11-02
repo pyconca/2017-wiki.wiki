@@ -24,6 +24,7 @@ To follow along, attendees will need working knowledge of Python and a laptop wi
 * Ke Sun
 * Mafinar Khan
 * Steven Seguin
+* François Leblanc
 * Replace this
 
 ---
@@ -90,6 +91,7 @@ TBD
 ### Add your name here:
 
 * Mafinar Khan
+* François Leblanc
 * Replace this
 
 ---
