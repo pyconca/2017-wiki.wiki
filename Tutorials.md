@@ -98,9 +98,14 @@ TBD
 GraphQL is a query language that facilitates data centric communication between clients and servers. It is designed to be language agnostic, and there is one or more implementations of it in almost all major languages. In this tutorial, I will focus on API designining with GraphQL through Python.
 
 I would start off with introducing the concept of GraphQL, why was it made and what are the more natural type of problems it tries to solve. It will be followed by presentation of some minor use cases and how an API designer would go on thinking about the design. How Python and GraphQL come together and an introduction to the Graphene work-flow will precede the longest part of the tutorial, developing a real life Asset Tracking API with Django and Graphene. I had created RESTful asset tracking systems with Django few years back. I intend to create a similar and simplified version through GraphQL and explain every step along the way, with relevant and neutral experience comparisons when needed. My main focus will be on three "How to"-s in descending order of emphasis: i) How to Think, ii) How to Create, iii) How to Test.
+
 ### Software requirements
-TBD
+* A system with Python 2.7+ and pip
+* We will be installing the following libraries during the tutorial
+    - Django
+    - django-graphene
+* `[Optional]` This tutorial will focus on back-end API, but there will be an implementation of an accompanying SPA that leverages that API. If you wish to run it, then you'd need to have NodeJS and NPM installed. This is not required for the code-along, only if you're curious and want to do a quick run.
 
 ### Add your name here:
 
-* Replace this
+* Mafinar R Khan
