@@ -22,6 +22,7 @@ To follow along, attendees will need working knowledge of Python and a laptop wi
 
 * Danial Gagne
 * Ke Sun
+* Mafinar Khan
 * Replace this
 
 ---
@@ -57,6 +58,7 @@ TBD
 
 ### Add your name here:
 
+* Mafinar Khan
 * Replace this
 
 ---
@@ -86,6 +88,7 @@ TBD
 
 ### Add your name here:
 
+* Mafinar Khan
 * Replace this
 
 ---
@@ -112,3 +115,4 @@ Anyone with the knowledge of Python and web development with it would feel comfo
 ### Add your name here:
 
 * Ke Sun
+* Replace this
