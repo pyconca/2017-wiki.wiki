@@ -25,6 +25,7 @@ To follow along, attendees will need working knowledge of Python and a laptop wi
 * Mafinar Khan
 * Steven Seguin
 * François Leblanc
+* Renaud Grandjean-Joyeux
 * Replace this
 
 ---
@@ -61,6 +62,7 @@ TBD
 ### Add your name here:
 
 * Mafinar Khan
+* Renaud Grandjean-Joyeux
 * Replace this
 
 ---
