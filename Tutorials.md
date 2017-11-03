@@ -63,6 +63,7 @@ TBD
 
 * Mafinar Khan
 * Renaud Grandjean-Joyeux
+* Danial Gagne
 * Replace this
 
 ---
