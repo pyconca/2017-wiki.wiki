@@ -95,6 +95,7 @@ TBD
 
 * Mafinar Khan
 * François Leblanc
+* Andry Randriamoeliarivony
 * Replace this
 
 ---
