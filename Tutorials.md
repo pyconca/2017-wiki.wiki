@@ -26,6 +26,7 @@ To follow along, attendees will need working knowledge of Python and a laptop wi
 * Steven Seguin
 * François Leblanc
 * Renaud Grandjean-Joyeux
+* Ankit Mittal
 * Replace this
 
 ---
@@ -96,6 +97,7 @@ TBD
 * Mafinar Khan
 * François Leblanc
 * Andry Randriamoeliarivony
+* Ankit Mittal
 * Replace this
 
 ---
