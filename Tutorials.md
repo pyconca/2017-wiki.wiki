@@ -124,4 +124,4 @@ Anyone with the knowledge of Python and web development with it would feel comfo
 ### Add your name here:
 
 * Ke Sun
-* Replace this
+* Hoa Du - looking for a project related to machine learning and prediction
