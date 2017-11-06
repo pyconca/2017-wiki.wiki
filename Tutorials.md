@@ -90,7 +90,10 @@ We will not go to the moon (only 60 minutes), but you will do the basics so you 
 * What about a tool for hiding/showing different lines?
 * Get you started with your own tools
 ### Software requirements
-TBD
+
+* Upstream version of matplotlib (master from github) installed and running
+* GTK3 or Tk backends working (prefereably GTK3)
+* Make sure the example `matplotlib/examples/user_interfaces/toolmanager_sgskip.py` works
 
 ### Add your name here:
 
