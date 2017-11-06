@@ -27,7 +27,7 @@ To follow along, attendees will need working knowledge of Python and a laptop wi
 * François Leblanc
 * Renaud Grandjean-Joyeux
 * Ankit Mittal
-* Replace this
+* Hoa Du
 
 ---
 
@@ -98,7 +98,7 @@ TBD
 * François Leblanc
 * Andry Randriamoeliarivony
 * Ankit Mittal
-* Replace this
+* Hoa Du
 
 ---
 
@@ -124,4 +124,3 @@ Anyone with the knowledge of Python and web development with it would feel comfo
 ### Add your name here:
 
 * Ke Sun
-* Hoa Du - looking for a project related to machine learning and prediction
