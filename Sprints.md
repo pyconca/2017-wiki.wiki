@@ -41,3 +41,4 @@ Being a developer of tracing tools, I would like to discuss how tracing tools ar
    - [Ian Flores](https://github.com/ian-flores)
        - I would like to work on something related to Data Science or Machine Learning. 
    - [Myles Braithwaite](https://github.com/myles)
+   - Hoa Du - projects that uses Machine Learning to predict 
