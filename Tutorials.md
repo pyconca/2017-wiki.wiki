@@ -33,7 +33,7 @@ To follow along, attendees will need working knowledge of Python and a laptop wi
 * David Ward
 * Ihtisham Mazhar
 * [Nadia Tahiri](https://github.com/TahiriNadia)
-
+* Cam Guinemer
 ---
 
 ## [Python can do that? Building cross-platform graphical tools for Android and iOS with Kivy](https://2017.pycon.ca/schedule/16/)
@@ -78,7 +78,7 @@ TBD
 * Danial Gagne
 * [Keefer Rourke](https://github.com/keeferrourke)
 * [Nadia Tahiri](https://github.com/TahiriNadia)
-
+* Cam Guinemer
 ---
 
 ## [Matplotlib custom tools universe](https://2017.pycon.ca/schedule/34/)
@@ -116,7 +116,7 @@ We will not go to the moon (only 60 minutes), but you will do the basics so you 
 * Hoa Du
 * Dan Gale
 * Jonathan Deng
-
+* Cam Guinemer
 ---
 
 ## [Thinking in GraphQL with Python](https://2017.pycon.ca/schedule/19/)
@@ -143,3 +143,4 @@ Anyone with the knowledge of Python and web development with it would feel comfo
 * Ke Sun
 * Myles Braithwaite
 * Audric Schiltknecht
+* Cam Guinemer
