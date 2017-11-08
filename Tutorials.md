@@ -114,6 +114,7 @@ We will not go to the moon (only 60 minutes), but you will do the basics so you 
 * Ankit Mittal
 * Hoa Du
 * Dan Gale
+* Jonathan Deng
 
 ---
 
