@@ -49,4 +49,5 @@ Being a developer of tracing tools, I would like to discuss how tracing tools ar
    - [Nadia Tahiri](https://github.com/TahiriNadia)
    - [Victoria Powell](https://github.com/VictoriaPowell)
        - Interested in working on fullstack development and learning more about open source. 
-   - [Jenniffer Paniagua](https://github.com/jpaniagua07)
+   - [Jenniffer Paniagua](https://github.com/jpaniagua07)  
+   - Paul Pype
