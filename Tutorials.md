@@ -90,6 +90,7 @@ TBD
 * [Paul Gamble](https://github.com/paulywill)
 * [Victoria Powell](https://github.com/VictoriaPowell)
 * Nik Sieber
+* Abbas Taher
 ---
 
 ## [Matplotlib custom tools universe](https://2017.pycon.ca/schedule/34/)
