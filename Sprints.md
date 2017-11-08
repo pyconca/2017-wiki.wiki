@@ -45,3 +45,4 @@ Being a developer of tracing tools, I would like to discuss how tracing tools ar
    - Cody Antunez - Interested in web based projects or Tensorflow/Machine Learning projects.
    - [Karim Abou-Khalil](https://github.com/karkarn1)
    - Andy Palmer - PyLint or anything related to computer graphics or image processing
+   - Keefer Rourke
