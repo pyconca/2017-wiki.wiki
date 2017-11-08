@@ -79,6 +79,7 @@ TBD
 * [Keefer Rourke](https://github.com/keeferrourke)
 * [Nadia Tahiri](https://github.com/TahiriNadia)
 * Cam Guinemer
+* Serge Basso
 ---
 
 ## [Matplotlib custom tools universe](https://2017.pycon.ca/schedule/34/)
@@ -145,3 +146,4 @@ Anyone with the knowledge of Python and web development with it would feel comfo
 * Myles Braithwaite
 * Audric Schiltknecht
 * Cam Guinemer
+* Serge Basso
