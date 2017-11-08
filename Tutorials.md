@@ -30,6 +30,7 @@ To follow along, attendees will need working knowledge of Python and a laptop wi
 * Hoa Du
 * [Keefer Rourke](https://github.com/keeferrourke)
 * Dan Gale
+* David Ward
 
 ---
 
