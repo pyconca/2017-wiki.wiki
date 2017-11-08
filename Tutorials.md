@@ -36,6 +36,7 @@ To follow along, attendees will need working knowledge of Python and a laptop wi
 * Cam Guinemer
 * [Paul Gamble](https://github.com/paulywill)
 * [Victoria Powell](https://github.com/VictoriaPowell)
+* Nik Sieber
 ---
 
 ## [Python can do that? Building cross-platform graphical tools for Android and iOS with Kivy](https://2017.pycon.ca/schedule/16/)
@@ -86,6 +87,7 @@ TBD
 * Serge Basso
 * [Paul Gamble](https://github.com/paulywill)
 * [Victoria Powell](https://github.com/VictoriaPowell)
+* Nik Sieber
 ---
 
 ## [Matplotlib custom tools universe](https://2017.pycon.ca/schedule/34/)
@@ -155,3 +157,4 @@ Anyone with the knowledge of Python and web development with it would feel comfo
 * Serge Basso
 * [Paul Gamble](https://github.com/paulywill)
 * [Victoria Powell](https://github.com/VictoriaPowell)
+* Nik Sieber
