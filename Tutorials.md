@@ -29,6 +29,7 @@ To follow along, attendees will need working knowledge of Python and a laptop wi
 * Ankit Mittal
 * Hoa Du
 * Keefer Rourke
+* Dan Gale
 
 ---
 
