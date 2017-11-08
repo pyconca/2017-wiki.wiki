@@ -67,32 +67,6 @@ TBD
 
 ---
 
-## [How to navigate your data warehouse using a CLI](https://2017.pycon.ca/schedule/20/)
-
-### Chris Fournier
-
-### Sunday, November 19th, 2017 at 4:20 p.m.
-
-At Shopify we have over 2000 Python batch ETL jobs. These jobs depend upon each other’s output and have over 7000 edges between them forming a directed acyclic graph that, when visualized, is indiscernible from the hairballs that my cat pukes up.
-
-These jobs are created by a team of over 100 analysts and engineers who deploy 20-30 changes to them per day to production. With so many people and such a rapid pace of change, understanding how a dataset is constructed, debugging relationships, tracing the flow of data, or even just asking how prevalent a feature or type of relationship is becomes has been a daunting task requiring tracing not only 20k lines of YAML schedule files and 50k lines of Python code.
-
-To make asking questions about these jobs tractable, we’ve created a series of CLI tools that, when combined with unix tools, makes answering questions about our schedule possible.
-
-I’ll cover how we used some principles from dimensional modelling to flatten that graph into a series of tables that we can output using a CLI tool and then how one can use grep, awk, sort, join, and column to answer some real questions that we had about our schedule.
-
-Creating output that can be easily consumed by these tools can be a challenge. I’ll cover how to make sure that the CLI tool is performant enough to be usable when prototyping a complicated bash statement (e.g. how to produce output, cache data, etc.). I’ll also cover what your output should look like so that you can not read it yourself but also uses it in other commands/tools.
-
-I'll also cover how to construct the interface so that it's easy to use such a tool and make it as self-documenting as possible and how this has been used in real world situations when tracing the flow of bad data through our graph and to answer questions about the scale of our data warehouse.
-### Software requirements
-TBD
-
-### Add your name here:
-
-* Usama Mostafa
-
----
-
 ## [Simple made easy 2: a new infrastructure for microservices](https://2017.pycon.ca/schedule/22/)
 
 ### Steve Jackson
@@ -194,3 +168,31 @@ Anyone with the knowledge of Python and web development with it would feel comfo
 * Abbas Taher
 * Iruoma Nwabuzor
 * [Kyle Connolly](https://github.com/kylcon)
+
+---
+
+## [How to navigate your data warehouse using a CLI](https://2017.pycon.ca/schedule/20/)
+
+### Chris Fournier
+
+### Sunday, November 19th, 2017 at 4:20 p.m.
+
+At Shopify we have over 2000 Python batch ETL jobs. These jobs depend upon each other’s output and have over 7000 edges between them forming a directed acyclic graph that, when visualized, is indiscernible from the hairballs that my cat pukes up.
+
+These jobs are created by a team of over 100 analysts and engineers who deploy 20-30 changes to them per day to production. With so many people and such a rapid pace of change, understanding how a dataset is constructed, debugging relationships, tracing the flow of data, or even just asking how prevalent a feature or type of relationship is becomes has been a daunting task requiring tracing not only 20k lines of YAML schedule files and 50k lines of Python code.
+
+To make asking questions about these jobs tractable, we’ve created a series of CLI tools that, when combined with unix tools, makes answering questions about our schedule possible.
+
+I’ll cover how we used some principles from dimensional modelling to flatten that graph into a series of tables that we can output using a CLI tool and then how one can use grep, awk, sort, join, and column to answer some real questions that we had about our schedule.
+
+Creating output that can be easily consumed by these tools can be a challenge. I’ll cover how to make sure that the CLI tool is performant enough to be usable when prototyping a complicated bash statement (e.g. how to produce output, cache data, etc.). I’ll also cover what your output should look like so that you can not read it yourself but also uses it in other commands/tools.
+
+I'll also cover how to construct the interface so that it's easy to use such a tool and make it as self-documenting as possible and how this has been used in real world situations when tracing the flow of bad data through our graph and to answer questions about the scale of our data warehouse.
+### Software requirements
+TBD
+
+### Add your name here:
+
+* Usama Mostafa
+
+---
