@@ -38,6 +38,71 @@ To follow along, attendees will need working knowledge of Python and a laptop wi
 * Nik Sieber
 * Darrell Aucoin
 * Abbas Taher
+
+---
+
+## [Teaching Python to teens](https://2017.pycon.ca/schedule/38/)
+
+### Robyn Allen
+
+### Saturday, November 18th, 2017 at 11:50 a.m.
+
+How does one design a workshop accessible to beginners yet also challenging to seasoned Python programmers? This talk will summarize two pieces of curriculum which have proven successful in engaging teenagers in Boston in an extracurricular setting. Unlike traditional computer science lecture material, these problems ask the learner to spend the majority of their time designing an original solution (in pseudocode or outline form). A syntax guide (with sample code snippets) is provided in addition to starter .py files, but students can engage with the problems in a meaningful way even without writing perfectly-functioning Python code.
+
+The first challenge asks students to evaluate two essays about astronauts. One essay exhibits characteristics of strong writing while the other uses a weak, informal writing style. Beginner students are asked to list words they believe have no place in strong writing. Beginners then receive guidance in creating a Python list and using the "in" keyword to check the sample essays for weak words. Advanced students are provided with a much larger set of possible evaluation criteria and, if sufficiently advanced, may also choose to write a web scraper which could be used as a plagiarism checker. All students must develop methods that a computer could use to determine which essay is superior. Because many non-programmers have experience in writing essays, this challenge problem was developed in the hopes that non-programmers might use it to bring a taste of Python into their classes.
+
+The second challenge problem asks students to evaluate real data from a math quiz app. The provided data contains a nested dictionary (yes!!!! nested dictionaries!!!! WIN) and may be analyzed directly in Python or in MongoDB (via PyMongo) using the MongoDB aggregation pipeline.
+
+The goal of this talk is to empower attendees to offer similar workshops (for teens) regardless of prior programming experience. As the world faces not only a shortage of software engineers but also a shortage of available engineer-teachers, new curriculum which enables non-programmers (i.e., librarians, English teachers, history teachers, after school mentors, etc.) to teach programming is urgently needed.
+
+Whether or not you have teaching experience (or Python experience), come to this talk and help further the conversation about Python literacy!
+### Software requirements
+TBD
+
+### Add your name here:
+
+* Usama Mostafa
+
+---
+
+## [Gathering stock data with Python: changing methods following the demise of Yahoo Finance](https://2017.pycon.ca/schedule/54/)
+
+### Cam Nugent
+
+### Saturday, November 18th, 2017 at 1:50 p.m.
+
+For many years numerous Python textbook examples have used the Yahoo Finance API as a data source for stock information. With Yahoo's abrupt end to this free service earlier this year, people have been forced to turn elsewhere for free and easily accessible sources of stock price data. Data source such as Google Finance and libraries like pandas_datareader are filling the gap, but functionality is often limited to American stock markets, or locked behind API access keys. This talk aims to discuss this changing landscape and discuss a simple set of python web scraping functions that one can use to access stock data for Canadian and international stock markets using Google Finance.
+### Software requirements
+TBD
+
+### Add your name here:
+
+* Usama Mostafa
+
+---
+
+## [Changing the world with Python and Kivy](https://2017.pycon.ca/schedule/9/)
+
+### Kjell Wooding
+
+### Saturday, November 18th, 2017 at 2:05 p.m.
+
+How do you change the world using Python?
+
+There are 250 million children in the world who are not learning the basics of reading, writing, or mathematics, many of whom don't have access to schools or teachers at all. In order to provide universal basic education worldwide, the UN estimates that it would require an additional 69 million teachers by 2030. Without unprecedented investment, it is simply not possible to overcome this shortfall on a global scale.
+
+In 2015, we started a project, called Learn Leap Fly, to help address this shortfall using software running on tablets and smartphones. What’s more, we chose Python and Kivy to build our solution.
+
+In this talk, we will describe this incredible combination of technologies, and explain how Python and Kivy make it possible to build a suite of cross-platform, multi-lingual, touch-based apps targeting Android and IOS devices. What’s more, because it’s Python, we can blend in world-class machine learning and make a solution which can be applied on a Global scale. Finally, we can do it all with a tiny team, a tiny budget, and a ridiculously tight timeline.
+
+This is the story of how we are changing the world with Python and Kivy.
+### Software requirements
+TBD
+
+### Add your name here:
+
+* Usama Mostafa
+
 ---
 
 ## [Python can do that? Building cross-platform graphical tools for Android and iOS with Kivy](https://2017.pycon.ca/schedule/16/)
@@ -64,6 +129,35 @@ TBD
 * Talha Mirza
 * [Paul Gamble](https://github.com/paulywill)
 * [Victoria Powell](https://github.com/VictoriaPowell)
+
+---
+
+## [Find the farm (data science insights into real estate pricing)](https://2017.pycon.ca/schedule/65/)
+
+### en zyme
+
+### Saturday, November 18th, 2017 at 2:20 p.m.
+
+Using gmplot, geopy, and Python data science tools we’ll discover realtor farms, and assess the characteristics of sales vs listing price. Real estate transactions tend to be geographically sparse and temporally rare. There is often both a listing and a selling agent in the representing a given property. The sales price is determined by a number of factor. While there has been considerable interest in building pricing models relying on physical parameters, there has been little work done in assessing the contribution of the realtor. The discovery of a ‘farm’ uses cluster identification methods. These farms can then be analyzed for imputed listing prices and the sales price, both of which are negotiated.
+
+The problem: Most real estate analytics deal only with property description and location. Markets can swing quickly from buyer’s to seller’s advantage, so timing and days on market is important. Agent effects are not well understood and can be a significant factor in determining the actual price. Data source are examined . Python Modules utilized. Application of data science, e.g. modules pycluster, pyclustering, scikit-learn. (the talk is primarily application, not theory)
+
+Examples of geographic and hidden affinity Analysis of listing price to appraisal and listing agent effect Analysis of over/under-performance of sales price to listing price Determination of listing agent vs selling agent negotiation skills. Effect of dual agency on pricing. Effect of listing agent Farms on neighborhood pricing.
+
+Consideration as a Machine Learning project using Theano or TensorFlow , Keras, Sonnet tflearn
+
+Conclusions and future directions Questions
+
+data, code, notebooks, and graphics will be included
+
+The methodology presented is likely applicable to other low-volume high-value facilitated transactions.
+
+### Software requirements
+TBD
+
+### Add your name here:
+
+* Usama Mostafa
 
 ---
 
