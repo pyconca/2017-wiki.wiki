@@ -117,6 +117,7 @@ We will not go to the moon (only 60 minutes), but you will do the basics so you 
 * Dan Gale
 * Jonathan Deng
 * Cam Guinemer
+* Allen P. Doss
 ---
 
 ## [Thinking in GraphQL with Python](https://2017.pycon.ca/schedule/19/)
