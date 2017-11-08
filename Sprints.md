@@ -46,3 +46,4 @@ Being a developer of tracing tools, I would like to discuss how tracing tools ar
    - [Karim Abou-Khalil](https://github.com/karkarn1)
    - Andy Palmer - PyLint or anything related to computer graphics or image processing
    - [Keefer Rourke](https://github.com/keeferrourke)
+   - [Nadia Tahiri](https://github.com/TahiriNadia)
