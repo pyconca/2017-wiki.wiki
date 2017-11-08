@@ -47,3 +47,5 @@ Being a developer of tracing tools, I would like to discuss how tracing tools ar
    - Andy Palmer - PyLint or anything related to computer graphics or image processing
    - [Keefer Rourke](https://github.com/keeferrourke)
    - [Nadia Tahiri](https://github.com/TahiriNadia)
+   - [Victoria Powell](https://github.com/VictoriaPowell)
+       - Interested in working on fullstack development and learning more about open source. 
