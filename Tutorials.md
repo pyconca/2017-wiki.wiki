@@ -78,6 +78,9 @@ TBD
 ### Add your name here:
 
 * Usama Mostafa
+* John Harrigan
+* Dilhan Tanir
+* Nassim Tabet
 
 ---
 
@@ -158,6 +161,9 @@ TBD
 ### Add your name here:
 
 * Usama Mostafa
+* Nassim Tabet
+* John Harrigan
+* Dilhan Tanir
 
 ---
 
