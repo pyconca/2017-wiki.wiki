@@ -32,6 +32,7 @@ To follow along, attendees will need working knowledge of Python and a laptop wi
 * Dan Gale
 * David Ward
 * Ihtisham Mazhar
+* [Nadia Tahiri](https://github.com/TahiriNadia)
 
 ---
 
@@ -55,6 +56,7 @@ TBD
 * Shawn Elbaz
 * [Keefer Rourke](https://github.com/keeferrourke)
 * Ihtisham Mazhar
+* [Nadia Tahiri](https://github.com/TahiriNadia)
 
 ---
 
@@ -74,6 +76,7 @@ TBD
 * Renaud Grandjean-Joyeux
 * Danial Gagne
 * [Keefer Rourke](https://github.com/keeferrourke)
+* [Nadia Tahiri](https://github.com/TahiriNadia)
 
 ---
 
