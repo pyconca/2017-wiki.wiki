@@ -28,6 +28,7 @@ To follow along, attendees will need working knowledge of Python and a laptop wi
 * Renaud Grandjean-Joyeux
 * Ankit Mittal
 * Hoa Du
+* Keefer Rourke
 
 ---
 
@@ -49,6 +50,7 @@ TBD
 * Replace this
 * Radu Raicea
 * Shawn Elbaz
+* Keefer
 
 ---
 
@@ -67,7 +69,7 @@ TBD
 * Mafinar Khan
 * Renaud Grandjean-Joyeux
 * Danial Gagne
-* Replace this
+* Keefer Rourke
 
 ---
 
