@@ -28,7 +28,7 @@ To follow along, attendees will need working knowledge of Python and a laptop wi
 * Renaud Grandjean-Joyeux
 * Ankit Mittal
 * Hoa Du
-* Keefer Rourke
+* [Keefer Rourke](https://github.com/keeferrourke)
 * Dan Gale
 
 ---
@@ -51,7 +51,7 @@ TBD
 * Replace this
 * Radu Raicea
 * Shawn Elbaz
-* Keefer
+* [Keefer Rourke](https://github.com/keeferrourke)
 
 ---
 
@@ -70,7 +70,7 @@ TBD
 * Mafinar Khan
 * Renaud Grandjean-Joyeux
 * Danial Gagne
-* Keefer Rourke
+* [Keefer Rourke](https://github.com/keeferrourke)
 
 ---
 
