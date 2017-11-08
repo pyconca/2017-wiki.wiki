@@ -43,3 +43,4 @@ Being a developer of tracing tools, I would like to discuss how tracing tools ar
    - [Myles Braithwaite](https://github.com/myles)
    - Hoa Du - projects that uses Machine Learning to predict 
    - [Karim Abou-Khalil](https://github.com/karkarn1)
+   - Andy Palmer - PyLint or anything related to computer graphics or image processing
