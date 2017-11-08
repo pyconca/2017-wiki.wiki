@@ -47,6 +47,8 @@ TBD
 
 * Danial Gagne
 * Replace this
+* Radu Raicea
+* Shawn Elbaz
 
 ---
 
