@@ -59,6 +59,7 @@ TBD
 * Ihtisham Mazhar
 * [Nadia Tahiri](https://github.com/TahiriNadia)
 * Talha Mirza
+* [Paul Gamble](https://github.com/paulywill)
 
 ---
 
