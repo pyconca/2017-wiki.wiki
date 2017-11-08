@@ -37,6 +37,7 @@ To follow along, attendees will need working knowledge of Python and a laptop wi
 * [Paul Gamble](https://github.com/paulywill)
 * [Victoria Powell](https://github.com/VictoriaPowell)
 * Nik Sieber
+* Darrell Aucoin
 ---
 
 ## [Python can do that? Building cross-platform graphical tools for Android and iOS with Kivy](https://2017.pycon.ca/schedule/16/)
