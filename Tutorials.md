@@ -71,7 +71,7 @@ TBD
 
 ### Nina Zakharenko
 
-### Sunday, November 19th, 2017 at 4:20 p.m.
+### Sunday, November 19th, 2017 at 11:50 a.m.
 
 Are you an intermediate Python developer looking to level up? Luckily, Python provides us with a unique set of tools to make our code more elegant and readable. I’ll share practical pythonic solutions for supercharging your code with tools like Decorators, Context Managers, and Mixins.
 
