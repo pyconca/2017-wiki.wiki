@@ -57,6 +57,7 @@ TBD
 * [Keefer Rourke](https://github.com/keeferrourke)
 * Ihtisham Mazhar
 * [Nadia Tahiri](https://github.com/TahiriNadia)
+* Talha Mirza
 
 ---
 
