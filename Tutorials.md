@@ -31,6 +31,7 @@ To follow along, attendees will need working knowledge of Python and a laptop wi
 * [Keefer Rourke](https://github.com/keeferrourke)
 * Dan Gale
 * David Ward
+* Ihtisham Mazhar
 
 ---
 
@@ -53,6 +54,7 @@ TBD
 * Radu Raicea
 * Shawn Elbaz
 * [Keefer Rourke](https://github.com/keeferrourke)
+* Ihtisham Mazhar
 
 ---
 
