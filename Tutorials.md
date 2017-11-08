@@ -140,3 +140,4 @@ Anyone with the knowledge of Python and web development with it would feel comfo
 
 * Ke Sun
 * Myles Braithwaite
+* Audric Schiltknecht
