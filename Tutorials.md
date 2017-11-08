@@ -163,3 +163,4 @@ Anyone with the knowledge of Python and web development with it would feel comfo
 * [Victoria Powell](https://github.com/VictoriaPowell)
 * Nik Sieber
 * Darrell Aucoin
+* Abbas Taher
