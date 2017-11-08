@@ -129,6 +129,7 @@ We will not go to the moon (only 60 minutes), but you will do the basics so you 
 * Jonathan Deng
 * Cam Guinemer
 * Allen P. Doss
+* Darrell Aucoin
 ---
 
 ## [Thinking in GraphQL with Python](https://2017.pycon.ca/schedule/19/)
@@ -160,3 +161,4 @@ Anyone with the knowledge of Python and web development with it would feel comfo
 * [Paul Gamble](https://github.com/paulywill)
 * [Victoria Powell](https://github.com/VictoriaPowell)
 * Nik Sieber
+* Darrell Aucoin
