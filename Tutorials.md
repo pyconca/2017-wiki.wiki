@@ -22,7 +22,6 @@ To follow along, attendees will need working knowledge of Python and a laptop wi
 
 * Danial Gagne
 * Ke Sun
-* Mafinar Khan
 * Steven Seguin
 * François Leblanc
 * Renaud Grandjean-Joyeux
@@ -121,7 +120,6 @@ We will not go to the moon (only 60 minutes), but you will do the basics so you 
 
 ### Add your name here:
 
-* Mafinar Khan
 * François Leblanc
 * Andry Randriamoeliarivony
 * Ankit Mittal
