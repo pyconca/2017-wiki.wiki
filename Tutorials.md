@@ -40,6 +40,8 @@ To follow along, attendees will need working knowledge of Python and a laptop wi
 * Abbas Taher
 * Mathias Martens
 * Diana Gil
+* Erik Hauner
+* Jason Bernhardt
 
 ---
 
@@ -85,6 +87,8 @@ TBD
 * Nassim Tabet
 * Miti Modi
 * Allen P Doss
+* Jason Bernhardt
+
 ---
 
 ## [Changing the world with Python and Kivy](https://2017.pycon.ca/schedule/9/)
@@ -139,6 +143,8 @@ TBD
 * Franco Saliola
 * Susie Saliola
 * Paul Pype
+* Erik Hauner
+* Jason Bernhardt
 
 ---
 
@@ -217,6 +223,9 @@ TBD
 * Nik Sieber
 * Abbas Taher
 * Mathias Martens
+* Erik Hauner
+* Jason Bernhardt
+
 ---
 
 ## [Matplotlib custom tools universe](https://2017.pycon.ca/schedule/34/)
@@ -262,6 +271,8 @@ We will not go to the moon (only 60 minutes), but you will do the basics so you 
 * Nassim Tabet
 * Miti Modi
 * Asieh Harati
+* Erik Hauner
+
 ---
 
 ## [Thinking in GraphQL with Python](https://2017.pycon.ca/schedule/19/)
@@ -299,6 +310,9 @@ Anyone with the knowledge of Python and web development with it would feel comfo
 * [Kyle Connolly](https://github.com/kylcon)
 * Miti Modi
 * Mathias Martens
+* Erik Hauner
+* Jason Bernhardt
+
 ---
 
 ## [How to navigate your data warehouse using a CLI](https://2017.pycon.ca/schedule/20/)
@@ -328,5 +342,7 @@ TBD
 * Miti Modi
 * Myles Braithwaite
 * Asieh Harati
+* Erik Hauner
+* Jason Bernhardt
 
 ---
