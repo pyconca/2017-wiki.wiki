@@ -51,3 +51,5 @@ Being a developer of tracing tools, I would like to discuss how tracing tools ar
        - Interested in working on fullstack development and learning more about open source. 
    - [Jenniffer Paniagua](https://github.com/jpaniagua07)  
    - [Paul Pype](https://github.com/PaulPype) - interested in finding a newbie-friendly open source project
+   - Olesya Baranova
+       - Interested in projects related to Machine Learning, REST APIs, test frameworks.
