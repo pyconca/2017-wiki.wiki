@@ -38,6 +38,7 @@ To follow along, attendees will need working knowledge of Python and a laptop wi
 * Nik Sieber
 * Darrell Aucoin
 * Abbas Taher
+* Mathias Martens
 
 ---
 
@@ -209,6 +210,7 @@ TBD
 * [Victoria Powell](https://github.com/VictoriaPowell)
 * Nik Sieber
 * Abbas Taher
+* Mathias Martens
 ---
 
 ## [Matplotlib custom tools universe](https://2017.pycon.ca/schedule/34/)
@@ -289,6 +291,7 @@ Anyone with the knowledge of Python and web development with it would feel comfo
 * Iruoma Nwabuzor
 * [Kyle Connolly](https://github.com/kylcon)
 * Miti Modi
+* Mathias Martens
 ---
 
 ## [How to navigate your data warehouse using a CLI](https://2017.pycon.ca/schedule/20/)
