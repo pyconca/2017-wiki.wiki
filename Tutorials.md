@@ -108,6 +108,7 @@ TBD
 ### Add your name here:
 
 * Usama Mostafa
+* Franco Saliola
 
 ---
 
@@ -135,6 +136,7 @@ TBD
 * Talha Mirza
 * [Paul Gamble](https://github.com/paulywill)
 * [Victoria Powell](https://github.com/VictoriaPowell)
+* Franco Saliola
 
 ---
 
