@@ -43,6 +43,7 @@ To follow along, attendees will need working knowledge of Python and a laptop wi
 * Erik Hauner
 * Jason Bernhardt
 * Ludovic Demers
+* Nathan Blok
 
 ---
 
@@ -227,6 +228,7 @@ TBD
 * Erik Hauner
 * Jason Bernhardt
 * Jim Matchett
+* Nathan Blok
 
 ---
 
