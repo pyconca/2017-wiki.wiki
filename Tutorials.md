@@ -165,6 +165,7 @@ TBD
 * Nassim Tabet
 * John Harrigan
 * Dilhan Tanir
+* Miti Modi
 
 ---
 
