@@ -108,6 +108,7 @@ TBD
 ### Add your name here:
 
 * Usama Mostafa
+* Asieh Harati
 
 ---
 
@@ -187,6 +188,7 @@ TBD
 ### Add your name here:
 
 * Usama Mostafa
+* Asieh Harati
 
 ---
 
@@ -258,6 +260,7 @@ We will not go to the moon (only 60 minutes), but you will do the basics so you 
 * John Harrigan
 * Nassim Tabet
 * Miti Modi
+* Asieh Harati
 ---
 
 ## [Thinking in GraphQL with Python](https://2017.pycon.ca/schedule/19/)
@@ -323,5 +326,6 @@ TBD
 * David Howard
 * Miti Modi
 * Myles Braithwaite
+* Asieh Harati
 
 ---
