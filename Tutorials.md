@@ -252,6 +252,7 @@ We will not go to the moon (only 60 minutes), but you will do the basics so you 
 * Dilhan Tanir
 * John Harrigan
 * Nassim Tabet
+* Miti Modi
 ---
 
 ## [Thinking in GraphQL with Python](https://2017.pycon.ca/schedule/19/)
@@ -287,7 +288,7 @@ Anyone with the knowledge of Python and web development with it would feel comfo
 * Abbas Taher
 * Iruoma Nwabuzor
 * [Kyle Connolly](https://github.com/kylcon)
-
+* Miti Modi
 ---
 
 ## [How to navigate your data warehouse using a CLI](https://2017.pycon.ca/schedule/20/)
@@ -314,5 +315,5 @@ TBD
 
 * Usama Mostafa
 * David Howard
-
+* Miti Modi
 ---
