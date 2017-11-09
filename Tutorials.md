@@ -84,7 +84,7 @@ TBD
 * Dilhan Tanir
 * Nassim Tabet
 * Miti Modi
-
+* Allen P Doss
 ---
 
 ## [Changing the world with Python and Kivy](https://2017.pycon.ca/schedule/9/)
