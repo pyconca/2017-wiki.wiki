@@ -138,6 +138,7 @@ TBD
 * [Victoria Powell](https://github.com/VictoriaPowell)
 * Franco Saliola
 * Susie Saliola
+* Paul Pype
 
 ---
 
