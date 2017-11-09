@@ -171,7 +171,7 @@ TBD
 * John Harrigan
 * Dilhan Tanir
 * Miti Modi
-
+* Allen P Doss
 ---
 
 ## [Elegant solutions for everyday Python problems](https://2017.pycon.ca/schedule/3/)
@@ -189,7 +189,7 @@ TBD
 
 * Usama Mostafa
 * Asieh Harati
-
+* Allen P Doss
 ---
 
 ## [Simple made easy 2: a new infrastructure for microservices](https://2017.pycon.ca/schedule/22/)
