@@ -108,7 +108,6 @@ TBD
 ### Add your name here:
 
 * Usama Mostafa
-* Franco Saliola
 
 ---
 
@@ -137,6 +136,7 @@ TBD
 * [Paul Gamble](https://github.com/paulywill)
 * [Victoria Powell](https://github.com/VictoriaPowell)
 * Franco Saliola
+* Susie Saliola
 
 ---
 
