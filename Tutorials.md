@@ -145,7 +145,7 @@ TBD
 * [Victoria Powell](https://github.com/VictoriaPowell)
 * Franco Saliola
 * Susie Saliola
-* Paul Pype
+* [Paul Pype](https://github.com/PaulPype)
 * Erik Hauner
 * Jason Bernhardt
 
