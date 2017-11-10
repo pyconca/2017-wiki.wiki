@@ -117,6 +117,7 @@ TBD
 
 * Usama Mostafa
 * Asieh Harati
+* Elvin Cordero
 
 ---
 
@@ -183,6 +184,7 @@ TBD
 * Dilhan Tanir
 * Miti Modi
 * Allen P Doss
+* Elvin Cordero
 ---
 
 ## [Elegant solutions for everyday Python problems](https://2017.pycon.ca/schedule/3/)
@@ -201,6 +203,7 @@ TBD
 * Usama Mostafa
 * Asieh Harati
 * Allen P Doss
+* Elvin Cordero
 ---
 
 ## [Simple made easy 2: a new infrastructure for microservices](https://2017.pycon.ca/schedule/22/)
@@ -279,6 +282,7 @@ We will not go to the moon (only 60 minutes), but you will do the basics so you 
 * Miti Modi
 * Asieh Harati
 * Erik Hauner
+* Elvin Cordero
 
 ---
 
@@ -321,6 +325,7 @@ Anyone with the knowledge of Python and web development with it would feel comfo
 * Jason Bernhardt
 * Tim Fenwick
 * [Jens Nistler](https://github.com/lociii)
+* Elvin Cordero
 
 ---
 
@@ -353,5 +358,6 @@ TBD
 * Asieh Harati
 * Erik Hauner
 * Jason Bernhardt
+* Elvin Cordero
 
 ---
