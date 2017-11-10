@@ -48,55 +48,6 @@ To follow along, attendees will need working knowledge of Python and a laptop wi
 
 ---
 
-## [Gathering stock data with Python: changing methods following the demise of Yahoo Finance](https://2017.pycon.ca/schedule/54/)
-
-### Cam Nugent
-
-### Saturday, November 18th, 2017 at 1:50 p.m.
-
-For many years numerous Python textbook examples have used the Yahoo Finance API as a data source for stock information. With Yahoo's abrupt end to this free service earlier this year, people have been forced to turn elsewhere for free and easily accessible sources of stock price data. Data source such as Google Finance and libraries like pandas_datareader are filling the gap, but functionality is often limited to American stock markets, or locked behind API access keys. This talk aims to discuss this changing landscape and discuss a simple set of python web scraping functions that one can use to access stock data for Canadian and international stock markets using Google Finance.
-### Software requirements
-TBD
-
-### Add your name here:
-
-* Usama Mostafa
-* John Harrigan
-* Dilhan Tanir
-* Nassim Tabet
-* Miti Modi
-* Allen P Doss
-* Jason Bernhardt
-* Elvin Cordero
-
----
-
-## [Changing the world with Python and Kivy](https://2017.pycon.ca/schedule/9/)
-
-### Kjell Wooding
-
-### Saturday, November 18th, 2017 at 2:05 p.m.
-
-How do you change the world using Python?
-
-There are 250 million children in the world who are not learning the basics of reading, writing, or mathematics, many of whom don't have access to schools or teachers at all. In order to provide universal basic education worldwide, the UN estimates that it would require an additional 69 million teachers by 2030. Without unprecedented investment, it is simply not possible to overcome this shortfall on a global scale.
-
-In 2015, we started a project, called Learn Leap Fly, to help address this shortfall using software running on tablets and smartphones. What’s more, we chose Python and Kivy to build our solution.
-
-In this talk, we will describe this incredible combination of technologies, and explain how Python and Kivy make it possible to build a suite of cross-platform, multi-lingual, touch-based apps targeting Android and IOS devices. What’s more, because it’s Python, we can blend in world-class machine learning and make a solution which can be applied on a Global scale. Finally, we can do it all with a tiny team, a tiny budget, and a ridiculously tight timeline.
-
-This is the story of how we are changing the world with Python and Kivy.
-### Software requirements
-TBD
-
-### Add your name here:
-
-* Usama Mostafa
-* Asieh Harati
-* Elvin Cordero
-
----
-
 ## [Python can do that? Building cross-platform graphical tools for Android and iOS with Kivy](https://2017.pycon.ca/schedule/16/)
 
 ### Stephen Astels
@@ -127,59 +78,6 @@ TBD
 * Erik Hauner
 * Jason Bernhardt
 
----
-
-## [Find the farm (data science insights into real estate pricing)](https://2017.pycon.ca/schedule/65/)
-
-### en zyme
-
-### Saturday, November 18th, 2017 at 2:20 p.m.
-
-Using gmplot, geopy, and Python data science tools we’ll discover realtor farms, and assess the characteristics of sales vs listing price. Real estate transactions tend to be geographically sparse and temporally rare. There is often both a listing and a selling agent in the representing a given property. The sales price is determined by a number of factor. While there has been considerable interest in building pricing models relying on physical parameters, there has been little work done in assessing the contribution of the realtor. The discovery of a ‘farm’ uses cluster identification methods. These farms can then be analyzed for imputed listing prices and the sales price, both of which are negotiated.
-
-The problem: Most real estate analytics deal only with property description and location. Markets can swing quickly from buyer’s to seller’s advantage, so timing and days on market is important. Agent effects are not well understood and can be a significant factor in determining the actual price. Data source are examined . Python Modules utilized. Application of data science, e.g. modules pycluster, pyclustering, scikit-learn. (the talk is primarily application, not theory)
-
-Examples of geographic and hidden affinity Analysis of listing price to appraisal and listing agent effect Analysis of over/under-performance of sales price to listing price Determination of listing agent vs selling agent negotiation skills. Effect of dual agency on pricing. Effect of listing agent Farms on neighborhood pricing.
-
-Consideration as a Machine Learning project using Theano or TensorFlow , Keras, Sonnet tflearn
-
-Conclusions and future directions Questions
-
-data, code, notebooks, and graphics will be included
-
-The methodology presented is likely applicable to other low-volume high-value facilitated transactions.
-
-### Software requirements
-TBD
-
-### Add your name here:
-
-* Usama Mostafa
-* Nassim Tabet
-* John Harrigan
-* Dilhan Tanir
-* Miti Modi
-* Allen P Doss
-* Elvin Cordero
----
-
-## [Elegant solutions for everyday Python problems](https://2017.pycon.ca/schedule/3/)
-
-### Nina Zakharenko
-
-### Sunday, November 19th, 2017 at 11:50 a.m.
-
-Are you an intermediate Python developer looking to level up? Luckily, Python provides us with a unique set of tools to make our code more elegant and readable. I’ll share practical pythonic solutions for supercharging your code with tools like Decorators, Context Managers, and Mixins.
-
-### Software requirements
-TBD
-
-### Add your name here:
-
-* Usama Mostafa
-* Asieh Harati
-* Allen P Doss
-* Elvin Cordero
 ---
 
 ## [Simple made easy 2: a new infrastructure for microservices](https://2017.pycon.ca/schedule/22/)
@@ -301,39 +199,6 @@ Anyone with the knowledge of Python and web development with it would feel comfo
 * Jason Bernhardt
 * Tim Fenwick
 * [Jens Nistler](https://github.com/lociii)
-* Elvin Cordero
-
----
-
-## [How to navigate your data warehouse using a CLI](https://2017.pycon.ca/schedule/20/)
-
-### Chris Fournier
-
-### Sunday, November 19th, 2017 at 4:20 p.m.
-
-At Shopify we have over 2000 Python batch ETL jobs. These jobs depend upon each other’s output and have over 7000 edges between them forming a directed acyclic graph that, when visualized, is indiscernible from the hairballs that my cat pukes up.
-
-These jobs are created by a team of over 100 analysts and engineers who deploy 20-30 changes to them per day to production. With so many people and such a rapid pace of change, understanding how a dataset is constructed, debugging relationships, tracing the flow of data, or even just asking how prevalent a feature or type of relationship is becomes has been a daunting task requiring tracing not only 20k lines of YAML schedule files and 50k lines of Python code.
-
-To make asking questions about these jobs tractable, we’ve created a series of CLI tools that, when combined with unix tools, makes answering questions about our schedule possible.
-
-I’ll cover how we used some principles from dimensional modelling to flatten that graph into a series of tables that we can output using a CLI tool and then how one can use grep, awk, sort, join, and column to answer some real questions that we had about our schedule.
-
-Creating output that can be easily consumed by these tools can be a challenge. I’ll cover how to make sure that the CLI tool is performant enough to be usable when prototyping a complicated bash statement (e.g. how to produce output, cache data, etc.). I’ll also cover what your output should look like so that you can not read it yourself but also uses it in other commands/tools.
-
-I'll also cover how to construct the interface so that it's easy to use such a tool and make it as self-documenting as possible and how this has been used in real world situations when tracing the flow of bad data through our graph and to answer questions about the scale of our data warehouse.
-### Software requirements
-TBD
-
-### Add your name here:
-
-* Usama Mostafa
-* David Howard
-* Miti Modi
-* Myles Braithwaite
-* Asieh Harati
-* Erik Hauner
-* Jason Bernhardt
 * Elvin Cordero
 
 ---
