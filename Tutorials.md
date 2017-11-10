@@ -319,6 +319,7 @@ Anyone with the knowledge of Python and web development with it would feel comfo
 * Erik Hauner
 * Jason Bernhardt
 * Tim Fenwick
+* [Jens Nistler](https://github.com/lociii)
 
 ---
 
