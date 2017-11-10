@@ -44,6 +44,7 @@ To follow along, attendees will need working knowledge of Python and a laptop wi
 * Jason Bernhardt
 * Ludovic Demers
 * Nathan Blok
+* Tim Fenwick
 
 ---
 
