@@ -53,3 +53,6 @@ Being a developer of tracing tools, I would like to discuss how tracing tools ar
    - [Paul Pype](https://github.com/PaulPype) - interested in finding a newbie-friendly open source project
    - Olesya Baranova
        - Interested in projects related to Machine Learning, REST APIs, test frameworks.
+   - Tim Fenwick
+       - Interested in development of REST and other APIs, good practices in library/framework development, Machine 
+         Learning, Analytics, Data Visualization.
