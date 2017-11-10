@@ -230,6 +230,7 @@ TBD
 * Jason Bernhardt
 * Jim Matchett
 * Nathan Blok
+* Tim Fenwick
 
 ---
 
@@ -317,6 +318,7 @@ Anyone with the knowledge of Python and web development with it would feel comfo
 * Mathias Martens
 * Erik Hauner
 * Jason Bernhardt
+* Tim Fenwick
 
 ---
 
