@@ -77,6 +77,8 @@ TBD
 * [Paul Pype](https://github.com/PaulPype)
 * Erik Hauner
 * Jason Bernhardt
+* Christopher Palazzolo
+* John Palazzolo
 
 ---
 
