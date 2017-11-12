@@ -22,31 +22,37 @@ Being a developer of tracing tools, I would like to discuss how tracing tools ar
 * Interested in sprinting on This Project? Add your name:
 
 ## Project Jupyter
-Project Jupyter exists to develop open-source software, open-standards, and services for interactive computing across dozens of programming languages.  We have a number of repos we'd love help with:
+Project Jupyter exists to develop open-source software, open-standards, and services for interactive computing across dozens of programming languages.  We have issues that require Python, JavaScript, TypeScript, HTML, design, dev-ops, travis, and technical writing, among other skils. Based on people's interest, we can help you find an issue for the sprint and get you to a PR!  We have a number of repos we'd love help with:
 
-* <https://github.com/ipython/ipython>
-* <https://github.com/jupyter/notebook>
-* <https://github.com/jupyter/nbconvert>
-* <https://github.com/jupyterhub/jupyterhub>
-* <https://github.com/jupyterhub/binderhub>
-* <https://github.com/jupyterlab/jupyterlab>
-* <https://github.com/jupyter-widgets/ipywidgets>
+* [iPython](https://github.com/ipython/ipython)
+  - [Sprint-friendly Issues](https://github.com/ipython/ipython/issues?q=is%3Aissue+is%3Aopen+label%3A%22Need+Contributor%22)
+  - [Gitter Channel](https://gitter.im/ipython/ipython)
+* [Jupyter Notebook](https://github.com/jupyter/notebook)
+  - [Sprint-friendly Issues](https://github.com/jupyter/notebook/issues?q=is%3Aissue+is%3Aopen+label%3A%22tag%3ANew+Contributor%22)
+  - [Gitter Channel](https://gitter.im/jupyter/notebook)
+* [nbconvert](https://github.com/jupyter/nbconvert)
+  - [Sprint-friendly issues](https://github.com/jupyter/nbconvert/issues?q=is%3Aissue+is%3Aopen+label%3Asprint-friendly)
+* [JupyterHub](https://github.com/jupyterhub/jupyterhub)
+  - [Sprint-friendly Issues](https://github.com/jupyterhub/jupyterhub/issues?q=is%3Aissue+is%3Aopen+label%3A%22help+wanted%22)
+  - [Gitter Channel](https://gitter.im/jupyterhub/jupyterhub)
+* [Binder](https://github.com/jupyterhub/binderhub)
+ - [Sprint-friendly Issues](https://github.com/jupyterhub/binderhub/issues?q=is%3Aopen+is%3Aissue+label%3A%22help+wanted%22)
+ - [Gitter Channel](https://gitter.im/jupyterhub/binder)
+* [JupyterLab](https://github.com/jupyterlab/jupyterlab)
+  - [Sprint-friendly Issues](https://github.com/jupyterlab/jupyterlab/issues?q=is%3Aopen+is%3Aissue+label%3A%22status%3AHelp+Wanted%22)
+  - [Gitter Channel](https://gitter.im/jupyterlab/jupyterlab)
+* [iPyWidgets](https://github.com/jupyter-widgets/ipywidgets)
+ - [Sprint-friendly Issues](https://github.com/jupyter-widgets/ipywidgets/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22)
+ - [Gitter Channel](https://gitter.im/jupyter-widgets/Lobby)
 * <https://github.com/jupyter/jupyter.github.io/>
+ - [Sprint-friendly Issues](https://github.com/jupyter/jupyter.github.io/issues?q=is%3Aissue+is%3Aopen+label%3Asprint-friendly)
 
-We have issues that require Python, JavaScript, TypeScript, HTML, design, dev-ops, travis, and technical writing, among other skils. Based on people's interest, we can help you find an issue for the sprint and get you to a PR!
+
 
 * Main Contact: [Jessica Forde](https://www.github.com/jzf2101)
 * Interested in sprinting on This Project? Add your name:
 * [Sprinter One](mailto:sprinterone@mailinator.com)
-* Sprint tasks / issues list:  
-* <https://github.com/ipython/ipython/issues?q=is%3Aissue+is%3Aopen+label%3A%22Need+Contributor%22>
-* <https://github.com/jupyter/notebook/issues?q=is%3Aissue+is%3Aopen+label%3A%22tag%3ANew+Contributor%22>
-* <https://github.com/jupyter/nbconvert/issues?q=is%3Aissue+is%3Aopen+label%3Asprint-friendly>
-* <https://github.com/jupyterhub/jupyterhub/issues?q=is%3Aissue+is%3Aopen+label%3A%22help+wanted%22>
-* <https://github.com/jupyterhub/binderhub/issues?q=is%3Aopen+is%3Aissue+label%3A%22help+wanted%22>
-* <https://github.com/jupyterlab/jupyterlab/issues?q=is%3Aopen+is%3Aissue+label%3A%22status%3AHelp+Wanted%22>
-* <https://github.com/jupyter-widgets/ipywidgets/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22>
-* <https://github.com/jupyter/jupyter.github.io/issues?q=is%3Aissue+is%3Aopen+label%3Asprint-friendly>
+
 
 ## Template
 
