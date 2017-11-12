@@ -31,21 +31,21 @@ Project Jupyter exists to develop open-source software, open-standards, and serv
   - [Sprint-friendly Issues](https://github.com/jupyter/notebook/issues?q=is%3Aissue+is%3Aopen+label%3A%22tag%3ANew+Contributor%22)
   - [Gitter Channel](https://gitter.im/jupyter/notebook)
 * [nbconvert](https://github.com/jupyter/nbconvert)
-  - [Sprint-friendly issues](https://github.com/jupyter/nbconvert/issues?q=is%3Aissue+is%3Aopen+label%3Asprint-friendly)
+  - [Sprint-friendly Issues](https://github.com/jupyter/nbconvert/issues?q=is%3Aissue+is%3Aopen+label%3Asprint-friendly)
 * [JupyterHub](https://github.com/jupyterhub/jupyterhub)
   - [Sprint-friendly Issues](https://github.com/jupyterhub/jupyterhub/issues?q=is%3Aissue+is%3Aopen+label%3A%22help+wanted%22)
   - [Gitter Channel](https://gitter.im/jupyterhub/jupyterhub)
 * [Binder](https://github.com/jupyterhub/binderhub)
- - [Sprint-friendly Issues](https://github.com/jupyterhub/binderhub/issues?q=is%3Aopen+is%3Aissue+label%3A%22help+wanted%22)
- - [Gitter Channel](https://gitter.im/jupyterhub/binder)
+  - [Sprint-friendly Issues](https://github.com/jupyterhub/binderhub/issues?q=is%3Aopen+is%3Aissue+label%3A%22help+wanted%22)
+  - [Gitter Channel](https://gitter.im/jupyterhub/binder)
 * [JupyterLab](https://github.com/jupyterlab/jupyterlab)
   - [Sprint-friendly Issues](https://github.com/jupyterlab/jupyterlab/issues?q=is%3Aopen+is%3Aissue+label%3A%22status%3AHelp+Wanted%22)
   - [Gitter Channel](https://gitter.im/jupyterlab/jupyterlab)
 * [iPyWidgets](https://github.com/jupyter-widgets/ipywidgets)
- - [Sprint-friendly Issues](https://github.com/jupyter-widgets/ipywidgets/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22)
- - [Gitter Channel](https://gitter.im/jupyter-widgets/Lobby)
-* <https://github.com/jupyter/jupyter.github.io/>
- - [Sprint-friendly Issues](https://github.com/jupyter/jupyter.github.io/issues?q=is%3Aissue+is%3Aopen+label%3Asprint-friendly)
+  - [Sprint-friendly Issues](https://github.com/jupyter-widgets/ipywidgets/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22)
+  - [Gitter Channel](https://gitter.im/jupyter-widgets/Lobby)
+* [Project Jupyter's Website](https://github.com/jupyter/jupyter.github.io/)
+  - [Sprint-friendly Issues](https://github.com/jupyter/jupyter.github.io/issues?q=is%3Aissue+is%3Aopen+label%3Asprint-friendly)
 
 
 
