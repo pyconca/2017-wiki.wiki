@@ -161,6 +161,8 @@ We will not go to the moon (only 60 minutes), but you will do the basics so you 
 * Erik Hauner
 * Elvin Cordero
 * [Ian Flores](https://github.com/ian-flores)
+* Karim Yacout
+* Sepideh Ghafouri
 
 ---
 
