@@ -80,6 +80,7 @@ TBD
 * Christopher Palazzolo
 * John Palazzolo
 * Andrew Francis
+* Max Humber
 
 ---
 
