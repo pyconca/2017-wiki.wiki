@@ -207,6 +207,7 @@ Anyone with the knowledge of Python and web development with it would feel comfo
 * Tim Fenwick
 * [Jens Nistler](https://github.com/lociii)
 * Elvin Cordero
+*Cedric Jolly
 * [Ian Flores](https://github.com/ian-flores)
 
 ---
