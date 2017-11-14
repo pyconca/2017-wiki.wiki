@@ -114,6 +114,7 @@ TBD
 * Jim Matchett
 * Nathan Blok
 * Tim Fenwick
+* Yinyi Hu
 
 ---
 
@@ -210,5 +211,6 @@ Anyone with the knowledge of Python and web development with it would feel comfo
 * Elvin Cordero
 * Cedric Jolly
 * [Ian Flores](https://github.com/ian-flores)
+* Yinyi Hu
 
 ---
