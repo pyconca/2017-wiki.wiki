@@ -81,6 +81,7 @@ TBD
 * John Palazzolo
 * Andrew Francis
 * Max Humber
+* Yinyi Hu
 
 ---
 
