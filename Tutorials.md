@@ -212,5 +212,6 @@ Anyone with the knowledge of Python and web development with it would feel comfo
 * Cedric Jolly
 * [Ian Flores](https://github.com/ian-flores)
 * Yinyi Hu
+* Brad Dillon
 
 ---
