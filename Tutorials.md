@@ -45,6 +45,7 @@ To follow along, attendees will need working knowledge of Python and a laptop wi
 * Ludovic Demers
 * Nathan Blok
 * Tim Fenwick
+* Christine Gibson
 
 ---
 
@@ -70,7 +71,6 @@ In this tutorial we will describe our experiences with Kivy, with a focus on rap
 ### Add your name here:
 
 * Danial Gagne
-* Replace this
 * Radu Raicea
 * Shawn Elbaz
 * [Keefer Rourke](https://github.com/keeferrourke)
@@ -221,5 +221,6 @@ Anyone with the knowledge of Python and web development with it would feel comfo
 * [Ian Flores](https://github.com/ian-flores)
 * Yinyi Hu
 * Brad Dillon
+* Christine Gibson
 
 ---
