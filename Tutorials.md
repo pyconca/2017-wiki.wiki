@@ -58,7 +58,14 @@ As developers at Learn Leap Fly, we have been using Python and Kivy to make inno
 
 In this tutorial we will describe our experiences with Kivy, with a focus on rapid tool development, and guide the audience through the creation of a simple multi-platform graphical tool.
 ### Software requirements
-TBD
+* The tutorial will be using python 2.7. Alternatively, Kivy mostly works with Python 3. Mostly.
+* You will need Jupyter Notebook and Kivy, as well as the notebooks and example data contained in this repo.
+* Easiest way to install Jupyter Notebook is by using [Anaconda](https://www.anaconda.com/download/)
+* Easiest / only way to install Kivy is by using the instructions at the [Kivy homepage](https://kivy.org/#download)
+* Note that we are not going to be running Kivy in the notebook, just from the command line.
+* (Optional) We will show how to build Kivy apps for iOS. To run this yourself requires the [kivy-ios](https://github.com/kivy/kivy-ios) package.
+
+
 
 ### Add your name here:
 
