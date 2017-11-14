@@ -166,6 +166,7 @@ We will not go to the moon (only 60 minutes), but you will do the basics so you 
 * [Ian Flores](https://github.com/ian-flores)
 * Karim Yacout
 * Sepideh Ghafouri
+* Martin Denault
 
 ---
 
