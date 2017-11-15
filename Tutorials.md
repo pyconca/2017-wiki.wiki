@@ -47,6 +47,7 @@ To follow along, attendees will need working knowledge of Python and a laptop wi
 * Tim Fenwick
 * Christine Gibson
 * Roberta Voulon
+* Steve Jackson
 
 ---
 
