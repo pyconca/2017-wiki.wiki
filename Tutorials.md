@@ -126,6 +126,7 @@ TBD
 * Tim Fenwick
 * Yinyi Hu
 * Roberta Voulon
+* [Josh Baker](https://github.com/joshuabaker2)
 
 ---
 
