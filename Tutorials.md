@@ -91,6 +91,7 @@ In this tutorial we will describe our experiences with Kivy, with a focus on rap
 * Andrew Francis
 * Max Humber
 * Yinyi Hu
+* Steve Jackson
 
 ---
 
