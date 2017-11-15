@@ -46,6 +46,7 @@ To follow along, attendees will need working knowledge of Python and a laptop wi
 * Nathan Blok
 * Tim Fenwick
 * Christine Gibson
+* Roberta Voulon
 
 ---
 
@@ -224,5 +225,6 @@ Anyone with the knowledge of Python and web development with it would feel comfo
 * Christine Gibson
 * Michael Mulley
 * [Andre Prado](https://github.com/andrecp)
+* Roberta Voulon
 
 ---
