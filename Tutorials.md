@@ -92,6 +92,7 @@ In this tutorial we will describe our experiences with Kivy, with a focus on rap
 * Max Humber
 * Yinyi Hu
 * Steve Jackson
+* Emeric Vigier
 
 ---
 
