@@ -227,5 +227,6 @@ Anyone with the knowledge of Python and web development with it would feel comfo
 * Michael Mulley
 * [Andre Prado](https://github.com/andrecp)
 * Roberta Voulon
+* [Anarosa Paredes](https://github.com/aarose)
 
 ---
