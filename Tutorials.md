@@ -250,4 +250,5 @@ Anyone with the knowledge of Python and web development with it would feel comfo
 * [Andres Roget](https://github.com/aroget)
 * [Marc-Antoine Parent](https://github.com/maparent)
 * Obiamaka Agbaneje
+* Mohamed Konate
 ---
