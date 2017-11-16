@@ -239,5 +239,6 @@ Anyone with the knowledge of Python and web development with it would feel comfo
 * Roberta Voulon
 * [Anarosa Paredes](https://github.com/aarose)
 * Emmanuel Thompson
+* [Andres Roget](https://github.com/aroget)
 
 ---
