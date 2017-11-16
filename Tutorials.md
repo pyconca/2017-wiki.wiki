@@ -50,6 +50,7 @@ To follow along, attendees will need working knowledge of Python and a laptop wi
 * Steve Jackson
 * Emmanuel Thompson
 * Wajdi Al-Hawari
+* Nitesh Arora
 ---
 
 ## [Python can do that? Building cross-platform graphical tools for Android and iOS with Kivy](https://2017.pycon.ca/schedule/16/)
@@ -135,6 +136,7 @@ TBD
 * [Josh Baker](https://github.com/joshuabaker2)
 * Philippe Casgrain
 * [Marc-Antoine Parent](https://github.com/maparent)
+* Nitesh Arora
 
 ---
 
