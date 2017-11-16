@@ -51,7 +51,7 @@ Project Jupyter exists to develop open-source software, open-standards, and serv
 
 * Main Contact: [Jessica Forde](https://www.github.com/jzf2101)
 * Interested in sprinting on This Project? Add your name:
-- [Mukandila Mukandila](https://github.com/meistermuka) I am interested in some of the stuff in the Project Jupyter sprint.
+  - [Mukandila Mukandila](https://github.com/meistermuka) I am interested in some of the stuff in the Project Jupyter sprint.
 * [Sprinter One](mailto:sprinterone@mailinator.com)
 
 
