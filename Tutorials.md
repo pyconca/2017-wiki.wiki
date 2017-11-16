@@ -133,6 +133,7 @@ TBD
 * Yinyi Hu
 * Roberta Voulon
 * [Josh Baker](https://github.com/joshuabaker2)
+* Philippe Casgrain
 
 ---
 
