@@ -53,6 +53,7 @@ To follow along, attendees will need working knowledge of Python and a laptop wi
 * Nitesh Arora
 * Trish Gillett
 * Phil Isaac
+* Obiamaka Agbaneje
 ---
 
 ## [Python can do that? Building cross-platform graphical tools for Android and iOS with Kivy](https://2017.pycon.ca/schedule/16/)
@@ -247,5 +248,5 @@ Anyone with the knowledge of Python and web development with it would feel comfo
 * Emmanuel Thompson
 * [Andres Roget](https://github.com/aroget)
 * [Marc-Antoine Parent](https://github.com/maparent)
-
+* Obiamaka Agbaneje
 ---
