@@ -52,6 +52,7 @@ To follow along, attendees will need working knowledge of Python and a laptop wi
 * Wajdi Al-Hawari
 * Nitesh Arora
 * Trish Gillett
+* Phil Isaac
 ---
 
 ## [Python can do that? Building cross-platform graphical tools for Android and iOS with Kivy](https://2017.pycon.ca/schedule/16/)
@@ -138,7 +139,7 @@ TBD
 * Philippe Casgrain
 * [Marc-Antoine Parent](https://github.com/maparent)
 * Nitesh Arora
-
+* Phil Isaac
 ---
 
 ## [Matplotlib custom tools universe](https://2017.pycon.ca/schedule/34/)
