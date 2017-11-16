@@ -48,7 +48,7 @@ To follow along, attendees will need working knowledge of Python and a laptop wi
 * Christine Gibson
 * Roberta Voulon
 * Steve Jackson
-
+* Emmanuel Thompson
 ---
 
 ## [Python can do that? Building cross-platform graphical tools for Android and iOS with Kivy](https://2017.pycon.ca/schedule/16/)
@@ -184,6 +184,7 @@ We will not go to the moon (only 60 minutes), but you will do the basics so you 
 * Karim Yacout
 * Sepideh Ghafouri
 * Martin Denault
+* Emmanuel Thompson
 
 ---
 
@@ -236,5 +237,6 @@ Anyone with the knowledge of Python and web development with it would feel comfo
 * [Andre Prado](https://github.com/andrecp)
 * Roberta Voulon
 * [Anarosa Paredes](https://github.com/aarose)
+* Emmanuel Thompson
 
 ---
