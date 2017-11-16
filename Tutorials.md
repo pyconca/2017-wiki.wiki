@@ -134,6 +134,7 @@ TBD
 * Roberta Voulon
 * [Josh Baker](https://github.com/joshuabaker2)
 * Philippe Casgrain
+* [Marc-Antoine Parent](https://github.com/maparent)
 
 ---
 
@@ -241,5 +242,6 @@ Anyone with the knowledge of Python and web development with it would feel comfo
 * [Anarosa Paredes](https://github.com/aarose)
 * Emmanuel Thompson
 * [Andres Roget](https://github.com/aroget)
+* [Marc-Antoine Parent](https://github.com/maparent)
 
 ---
