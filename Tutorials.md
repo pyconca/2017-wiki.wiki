@@ -113,6 +113,7 @@ In this tutorial we will describe our experiences with Kivy, with a focus on rap
 * Steve Jackson
 * Emeric Vigier
 * khaled kachkorian
+* Alejandra Cabrera
 
 ---
 
@@ -261,4 +262,5 @@ Anyone with the knowledge of Python and web development with it would feel comfo
 * [Marc-Antoine Parent](https://github.com/maparent)
 * Obiamaka Agbaneje
 * Mohamed Konate
+* Alejandra Cabrera
 ---
