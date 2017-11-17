@@ -40,6 +40,7 @@ To follow along, attendees will need working knowledge of Python and a laptop wi
 * Abbas Taher
 * Mathias Martens
 * Diana Gil
+* Emeric Vigier
 * Erik Hauner
 * Jason Bernhardt
 * Ludovic Demers
