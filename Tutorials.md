@@ -114,6 +114,7 @@ In this tutorial we will describe our experiences with Kivy, with a focus on rap
 * Emeric Vigier
 * khaled kachkorian
 * Alejandra Cabrera
+* Sean Casey
 
 ---
 
