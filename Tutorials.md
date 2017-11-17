@@ -267,4 +267,5 @@ Anyone with the knowledge of Python and web development with it would feel comfo
 * Mohamed Konate
 * Alejandra Cabrera
 * Sean Casey
+* Joshua Butler
 ---
