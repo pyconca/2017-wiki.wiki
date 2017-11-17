@@ -65,6 +65,7 @@ To follow along, attendees will need working knowledge of Python and a laptop wi
 * Seak Pek Chhan
 * Ghislain Bourgeois
 * Joshua Butler
+* Mark Iantorno
 ---
 
 ## [Python can do that? Building cross-platform graphical tools for Android and iOS with Kivy](https://2017.pycon.ca/schedule/16/)
@@ -266,5 +267,4 @@ Anyone with the knowledge of Python and web development with it would feel comfo
 * Mohamed Konate
 * Alejandra Cabrera
 * Sean Casey
-* Gary Graham
 ---
