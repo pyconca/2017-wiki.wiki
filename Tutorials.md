@@ -64,6 +64,7 @@ To follow along, attendees will need working knowledge of Python and a laptop wi
 * Alexandre Tremblay
 * Seak Pek Chhan
 * Ghislain Bourgeois
+* Joshua Butler
 ---
 
 ## [Python can do that? Building cross-platform graphical tools for Android and iOS with Kivy](https://2017.pycon.ca/schedule/16/)
