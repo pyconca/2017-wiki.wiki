@@ -156,6 +156,7 @@ TBD
 * [Marc-Antoine Parent](https://github.com/maparent)
 * Nitesh Arora
 * Phil Isaac
+* Gary Graham
 ---
 
 ## [Matplotlib custom tools universe](https://2017.pycon.ca/schedule/34/)
