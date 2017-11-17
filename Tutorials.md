@@ -66,6 +66,7 @@ To follow along, attendees will need working knowledge of Python and a laptop wi
 * Ghislain Bourgeois
 * Joshua Butler
 * Mark Iantorno
+* Dhia Ayachi
 ---
 
 ## [Python can do that? Building cross-platform graphical tools for Android and iOS with Kivy](https://2017.pycon.ca/schedule/16/)
@@ -157,6 +158,7 @@ TBD
 * Nitesh Arora
 * Phil Isaac
 * Gary Graham
+* Dhia Ayachi
 ---
 
 ## [Matplotlib custom tools universe](https://2017.pycon.ca/schedule/34/)
