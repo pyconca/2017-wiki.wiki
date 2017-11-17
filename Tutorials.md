@@ -118,6 +118,7 @@ In this tutorial we will describe our experiences with Kivy, with a focus on rap
 * khaled kachkorian
 * Alejandra Cabrera
 * Sean Casey
+* Vincent Lizotte
 
 ---
 
@@ -271,4 +272,5 @@ Anyone with the knowledge of Python and web development with it would feel comfo
 * Alejandra Cabrera
 * Sean Casey
 * Joshua Butler
+* Vincent Lizotte
 ---
