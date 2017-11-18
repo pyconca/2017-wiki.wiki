@@ -277,4 +277,5 @@ Anyone with the knowledge of Python and web development with it would feel comfo
 * Sean Casey
 * Joshua Butler
 * Vincent Lizotte
+* [Samuel Dion-Girardeau](https://github.com/samueldg)
 ---
