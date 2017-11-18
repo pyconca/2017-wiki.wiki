@@ -121,7 +121,6 @@ In this tutorial we will describe our experiences with Kivy, with a focus on rap
 * Yinyi Hu
 * Steve Jackson
 * Emeric Vigier
-* khaled kachkorian
 * Alejandra Cabrera
 * Sean Casey
 * Vincent Lizotte
