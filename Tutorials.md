@@ -178,6 +178,7 @@ TBD
 1. Saida Khazri
 1. Douglas Soares de Andrade
 1. [köusu](https://github.com/kousu)
+1. Mohamed Kerbachi
 
 ---
 
@@ -231,6 +232,7 @@ We will not go to the moon (only 60 minutes), but you will do the basics so you 
 1. Sepideh Ghafouri
 1. Martin Denault
 1. Emmanuel Thompson
+1. Mohamed Kerbachi
 
 ---
 
@@ -299,4 +301,5 @@ Anyone with the knowledge of Python and web development with it would feel comfo
 1. Timothée Faucon
 1. [Paul Morelle](https://github.com/madprog)
 1. Gary Graham
+1. Mohamed Kerbachi
 ---
