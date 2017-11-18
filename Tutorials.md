@@ -125,6 +125,7 @@ In this tutorial we will describe our experiences with Kivy, with a focus on rap
 * Alejandra Cabrera
 * Sean Casey
 * Vincent Lizotte
+* Oleksandr Huziy
 
 ---
 
