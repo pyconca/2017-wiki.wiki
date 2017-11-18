@@ -136,6 +136,7 @@ In this tutorial we will describe our experiences with Kivy, with a focus on rap
 1. Oleksandr Huziy
 1. Timothée Faucon
 1. Pierre Paul Lefebvre
+1. Joel Babcock
 
 ---
 
