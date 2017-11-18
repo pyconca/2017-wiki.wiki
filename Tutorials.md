@@ -167,6 +167,7 @@ TBD
 * Gary Graham
 * Dhia Ayachi
 * Dan Gale
+* Saida Khazri
 ---
 
 ## [Matplotlib custom tools universe](https://2017.pycon.ca/schedule/34/)
@@ -281,4 +282,5 @@ Anyone with the knowledge of Python and web development with it would feel comfo
 * Vincent Lizotte
 * [Samuel Dion-Girardeau](https://github.com/samueldg)
 * Ricardo Lima
+* Saida Khazri
 ---
