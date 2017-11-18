@@ -81,6 +81,7 @@ To follow along, attendees will need working knowledge of Python and a laptop wi
 1. Gary Graham
 1. Amy Wooding
 1. Mohamed Kerbachi
+1. Ahmed Belgana
 ---
 
 ## [Python can do that? Building cross-platform graphical tools for Android and iOS with Kivy](https://2017.pycon.ca/schedule/16/)
@@ -179,6 +180,7 @@ TBD
 1. Douglas Soares de Andrade
 1. [köusu](https://github.com/kousu)
 1. Mohamed Kerbachi
+1. Ahmed Belgana 
 
 ---
 
@@ -233,6 +235,7 @@ We will not go to the moon (only 60 minutes), but you will do the basics so you 
 1. Martin Denault
 1. Emmanuel Thompson
 1. Mohamed Kerbachi
+1. Ahmed Belgana
 
 ---
 
