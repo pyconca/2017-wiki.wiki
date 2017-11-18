@@ -20,64 +20,64 @@ To follow along, attendees will need working knowledge of Python and a laptop wi
 
 ### Add your name here:
 
-* Danial Gagne
-* Ke Sun
-* Steven Seguin
-* François Leblanc
-* Renaud Grandjean-Joyeux
-* Ankit Mittal
-* Hoa Du
-* [Keefer Rourke](https://github.com/keeferrourke)
-* Dan Gale
-* David Ward
-* Ihtisham Mazhar
-* [Nadia Tahiri](https://github.com/TahiriNadia)
-* Cam Guinemer
-* [Paul Gamble](https://github.com/paulywill)
-* [Victoria Powell](https://github.com/VictoriaPowell)
-* Nik Sieber
-* Darrell Aucoin
-* Abbas Taher
-* Diana Gil
-* Emeric Vigier
-* Erik Hauner
-* Jason Bernhardt
-* Ludovic Demers
-* Nathan Blok
-* Tim Fenwick
-* Christine Gibson
-* Roberta Voulon
-* Steve Jackson
-* Emmanuel Thompson
-* Wajdi Al-Hawari
-* Nitesh Arora
-* Trish Gillett
-* Phil Isaac
-* Obiamaka Agbaneje
-* Annaelle Duff
-* Mohamed Konate
-* khaled kachkorian
-* Yann Parizeau
-* David Côté
-* Deept Ijoshi
-* Ahmad Akkaoui
-* Alexandre Tremblay
-* Seak Pek Chhan
-* Ghislain Bourgeois
-* Joshua Butler
-* Mark Iantorno
-* Dhia Ayachi
-* Saida Khazri
-* Michael Mulley
-* Olesya Baranova
-* François Lefebvre
-* Oleksandr Huziy
-* Ricardo Lima
-* Douglas Soares de Andrade
-* Ai O
-* Timothée Faucon
-* [Paul Morelle](https://github.com/madprog)
-* Javier Ramirez Martinez
+1. Danial Gagne
+1. Ke Sun
+1. Steven Seguin
+1. François Leblanc
+1. Renaud Grandjean-Joyeux
+1. Ankit Mittal
+1. Hoa Du
+1. [Keefer Rourke](https://github.com/keeferrourke)
+1. Dan Gale
+1. David Ward
+1. Ihtisham Mazhar
+1. [Nadia Tahiri](https://github.com/TahiriNadia)
+1. Cam Guinemer
+1. [Paul Gamble](https://github.com/paulywill)
+1. [Victoria Powell](https://github.com/VictoriaPowell)
+1. Nik Sieber
+1. Darrell Aucoin
+1. Abbas Taher
+1. Diana Gil
+1. Emeric Vigier
+1. Erik Hauner
+1. Jason Bernhardt
+1. Ludovic Demers
+1. Nathan Blok
+1. Tim Fenwick
+1. Christine Gibson
+1. Roberta Voulon
+1. Steve Jackson
+1. Emmanuel Thompson
+1. Wajdi Al-Hawari
+1. Nitesh Arora
+1. Trish Gillett
+1. Phil Isaac
+1. Obiamaka Agbaneje
+1. Annaelle Duff
+1. Mohamed Konate
+1. khaled kachkorian
+1. Yann Parizeau
+1. David Côté
+1. Deept Ijoshi
+1. Ahmad Akkaoui
+1. Alexandre Tremblay
+1. Seak Pek Chhan
+1. Ghislain Bourgeois
+1. Joshua Butler
+1. Mark Iantorno
+1. Dhia Ayachi
+1. Saida Khazri
+1. Michael Mulley
+1. Olesya Baranova
+1. François Lefebvre
+1. Oleksandr Huziy
+1. Ricardo Lima
+1. Douglas Soares de Andrade
+1. Ai O
+1. Timothée Faucon
+1. [Paul Morelle](https://github.com/madprog)
+1. Javier Ramirez Martinez
 ---
 
 ## [Python can do that? Building cross-platform graphical tools for Android and iOS with Kivy](https://2017.pycon.ca/schedule/16/)
