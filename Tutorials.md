@@ -191,6 +191,7 @@ TBD
 1. [JPLemelin](https://github.com/jplemelin) 
 1. [Francis Bolduc](https://github.com/francisbolduc) 
 1. Joshua Butler
+1. Andrew Jenssen
 ---
 
 ## [Matplotlib custom tools universe](https://2017.pycon.ca/schedule/34/)
