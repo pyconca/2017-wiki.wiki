@@ -166,6 +166,7 @@ TBD
 * Phil Isaac
 * Gary Graham
 * Dhia Ayachi
+* Dan Gale
 ---
 
 ## [Matplotlib custom tools universe](https://2017.pycon.ca/schedule/34/)
