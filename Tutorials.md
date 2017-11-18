@@ -78,6 +78,7 @@ To follow along, attendees will need working knowledge of Python and a laptop wi
 1. Timothée Faucon
 1. [Paul Morelle](https://github.com/madprog)
 1. Javier Ramirez Martinez
+1. Gary Graham
 ---
 
 ## [Python can do that? Building cross-platform graphical tools for Android and iOS with Kivy](https://2017.pycon.ca/schedule/16/)
