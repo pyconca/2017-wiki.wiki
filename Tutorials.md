@@ -38,7 +38,6 @@ To follow along, attendees will need working knowledge of Python and a laptop wi
 * Nik Sieber
 * Darrell Aucoin
 * Abbas Taher
-* Mathias Martens
 * Diana Gil
 * Emeric Vigier
 * Erik Hauner
@@ -152,7 +151,6 @@ TBD
 * [Victoria Powell](https://github.com/VictoriaPowell)
 * Nik Sieber
 * Abbas Taher
-* Mathias Martens
 * Erik Hauner
 * Jason Bernhardt
 * Jim Matchett
@@ -257,7 +255,6 @@ Anyone with the knowledge of Python and web development with it would feel comfo
 * Iruoma Nwabuzor
 * [Kyle Connolly](https://github.com/kylcon)
 * Miti Modi
-* Mathias Martens
 * Erik Hauner
 * Jason Bernhardt
 * Tim Fenwick
