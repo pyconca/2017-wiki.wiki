@@ -294,4 +294,5 @@ Anyone with the knowledge of Python and web development with it would feel comfo
 * Douglas Soares de Andrade
 * Ai Onda
 * Timothée Faucon
+* [Paul Morelle](https://github.com/madprog)
 ---
