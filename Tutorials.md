@@ -321,4 +321,5 @@ Anyone with the knowledge of Python and web development with it would feel comfo
 1. Éric Saulnier
 1. Benoit Paquet
 1. [JPLemelin](https://github.com/jplemelin)
+1. [Francis Bolduc](https://github.com/francisbolduc) 
 ---
