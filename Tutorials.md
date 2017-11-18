@@ -105,32 +105,32 @@ In this tutorial we will describe our experiences with Kivy, with a focus on rap
 
 ### Add your name here:
 
-* Danial Gagne
-* Radu Raicea
-* Shawn Elbaz
-* [Keefer Rourke](https://github.com/keeferrourke)
-* Ihtisham Mazhar
-* [Nadia Tahiri](https://github.com/TahiriNadia)
-* Talha Mirza
-* [Paul Gamble](https://github.com/paulywill)
-* [Victoria Powell](https://github.com/VictoriaPowell)
-* Franco Saliola
-* Susie Saliola
-* [Paul Pype](https://github.com/PaulPype)
-* Erik Hauner
-* Jason Bernhardt
-* Christopher Palazzolo
-* John Palazzolo
-* Andrew Francis
-* Max Humber
-* Yinyi Hu
-* Steve Jackson
-* Emeric Vigier
-* Alejandra Cabrera
-* Sean Casey
-* Vincent Lizotte
-* Oleksandr Huziy
-* Timothée Faucon
+1. Danial Gagne
+1. Radu Raicea
+1. Shawn Elbaz
+1. [Keefer Rourke](https://github.com/keeferrourke)
+1. Ihtisham Mazhar
+1. [Nadia Tahiri](https://github.com/TahiriNadia)
+1. Talha Mirza
+1. [Paul Gamble](https://github.com/paulywill)
+1. [Victoria Powell](https://github.com/VictoriaPowell)
+1. Franco Saliola
+1. Susie Saliola
+1. [Paul Pype](https://github.com/PaulPype)
+1. Erik Hauner
+1. Jason Bernhardt
+1. Christopher Palazzolo
+1. John Palazzolo
+1. Andrew Francis
+1. Max Humber
+1. Yinyi Hu
+1. Steve Jackson
+1. Emeric Vigier
+1. Alejandra Cabrera
+1. Sean Casey
+1. Vincent Lizotte
+1. Oleksandr Huziy
+1. Timothée Faucon
 
 ---
 
