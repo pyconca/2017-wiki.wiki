@@ -170,6 +170,8 @@ TBD
 * Dan Gale
 * Saida Khazri
 * Douglas Soares de Andrade
+* [köusu](https://github.com/kousu)
+
 ---
 
 ## [Matplotlib custom tools universe](https://2017.pycon.ca/schedule/34/)
