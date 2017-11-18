@@ -137,7 +137,7 @@ In this tutorial we will describe our experiences with Kivy, with a focus on rap
 1. Timothée Faucon
 1. Pierre Paul Lefebvre
 1. Joel Babcock
-
+1. Derrick Yang
 ---
 
 ## [Simple made easy 2: a new infrastructure for microservices](https://2017.pycon.ca/schedule/22/)
