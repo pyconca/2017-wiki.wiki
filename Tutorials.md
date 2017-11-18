@@ -183,6 +183,7 @@ TBD
 1. Mohamed Kerbachi
 1. Ahmed Belgana 
 1. [JPLemelin](https://github.com/jplemelin) 
+1. [Francis Bolduc](https://github.com/francisbolduc) 
 ---
 
 ## [Matplotlib custom tools universe](https://2017.pycon.ca/schedule/34/)
