@@ -244,6 +244,7 @@ We will not go to the moon (only 60 minutes), but you will do the basics so you 
 1. Emmanuel Thompson
 1. Mohamed Kerbachi
 1. Ahmed Belgana
+1. [Félix Antoine Goudreault](https://github.com/fgoudreault)
 
 ---
 
