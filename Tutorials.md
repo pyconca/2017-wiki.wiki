@@ -74,6 +74,7 @@ To follow along, attendees will need working knowledge of Python and a laptop wi
 * Oleksandr Huziy
 * Ricardo Lima
 * Douglas Soares de Andrade
+* Ai O
 ---
 
 ## [Python can do that? Building cross-platform graphical tools for Android and iOS with Kivy](https://2017.pycon.ca/schedule/16/)
@@ -285,4 +286,5 @@ Anyone with the knowledge of Python and web development with it would feel comfo
 * Ricardo Lima
 * Saida Khazri
 * Douglas Soares de Andrade
+* Ai Onda
 ---
