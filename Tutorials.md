@@ -305,4 +305,5 @@ Anyone with the knowledge of Python and web development with it would feel comfo
 1. [Paul Morelle](https://github.com/madprog)
 1. Gary Graham
 1. Mohamed Kerbachi
+1. Alex Nastev
 ---
