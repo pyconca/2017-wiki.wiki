@@ -63,7 +63,7 @@ To follow along, attendees will need working knowledge of Python and a laptop wi
 1. Ahmad Akkaoui
 1. Alexandre Tremblay
 1. Seak Pek Chhan
-1. Ghislain Bourgeois
+1. [Ghislain Bourgeois](https://github.com/ghislainbourgeois)
 1. Joshua Butler
 1. Mark Iantorno
 1. Dhia Ayachi
@@ -306,4 +306,5 @@ Anyone with the knowledge of Python and web development with it would feel comfo
 1. Gary Graham
 1. Mohamed Kerbachi
 1. Alex Nastev
+1. [Ghislain Bourgeois](https://github.com/ghislainbourgeois)
 ---
