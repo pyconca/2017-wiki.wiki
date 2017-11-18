@@ -140,6 +140,8 @@ In this tutorial we will describe our experiences with Kivy, with a focus on rap
 1. Derrick Yang
 1. Jen Garner
 1. [Félix Antoine Goudreault](https://github.com/fgoudreault)
+1. Cody Antunez
+1. Jonathan Dundas
 ---
 
 ## [Simple made easy 2: a new infrastructure for microservices](https://2017.pycon.ca/schedule/22/)
