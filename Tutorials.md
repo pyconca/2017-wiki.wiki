@@ -75,7 +75,7 @@ To follow along, attendees will need working knowledge of Python and a laptop wi
 * Ricardo Lima
 * Douglas Soares de Andrade
 * Ai O
-* [Paul Morelle](https://github.com/madprog)
+* Timothée Faucon
 ---
 
 ## [Python can do that? Building cross-platform graphical tools for Android and iOS with Kivy](https://2017.pycon.ca/schedule/16/)
@@ -128,6 +128,7 @@ In this tutorial we will describe our experiences with Kivy, with a focus on rap
 * Sean Casey
 * Vincent Lizotte
 * Oleksandr Huziy
+* Timothée Faucon
 
 ---
 
@@ -290,4 +291,5 @@ Anyone with the knowledge of Python and web development with it would feel comfo
 * Saida Khazri
 * Douglas Soares de Andrade
 * Ai Onda
+* Timothée Faucon
 ---
