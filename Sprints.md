@@ -54,6 +54,7 @@ Project Jupyter exists to develop open-source software, open-standards, and serv
   - [Mukandila Mukandila](https://github.com/meistermuka) I am interested in some of the stuff in the Project Jupyter sprint.
   - [Nicole Parrot](https://github.com/CleoQc) Not sure how useful I can make myself but I'd like to try
   - [Doug Latornell](https://github.com/douglatornell)
+  - [Ankit Mittal](https://github.com/ankitml)
 
 
 ## Template
