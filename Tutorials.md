@@ -168,6 +168,7 @@ TBD
 * Dhia Ayachi
 * Dan Gale
 * Saida Khazri
+* Douglas Soares de Andrade
 ---
 
 ## [Matplotlib custom tools universe](https://2017.pycon.ca/schedule/34/)
@@ -283,4 +284,5 @@ Anyone with the knowledge of Python and web development with it would feel comfo
 * [Samuel Dion-Girardeau](https://github.com/samueldg)
 * Ricardo Lima
 * Saida Khazri
+* Douglas Soares de Andrade
 ---
