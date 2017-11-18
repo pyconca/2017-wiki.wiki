@@ -146,35 +146,35 @@ TBD
 
 ### Add your name here:
 
-* Mafinar Khan
-* Renaud Grandjean-Joyeux
-* Danial Gagne
-* [Keefer Rourke](https://github.com/keeferrourke)
-* [Nadia Tahiri](https://github.com/TahiriNadia)
-* Cam Guinemer
-* Serge Basso
-* [Paul Gamble](https://github.com/paulywill)
-* [Victoria Powell](https://github.com/VictoriaPowell)
-* Nik Sieber
-* Abbas Taher
-* Erik Hauner
-* Jason Bernhardt
-* Jim Matchett
-* Nathan Blok
-* Tim Fenwick
-* Yinyi Hu
-* Roberta Voulon
-* [Josh Baker](https://github.com/joshuabaker2)
-* Philippe Casgrain
-* [Marc-Antoine Parent](https://github.com/maparent)
-* Nitesh Arora
-* Phil Isaac
-* Gary Graham
-* Dhia Ayachi
-* Dan Gale
-* Saida Khazri
-* Douglas Soares de Andrade
-* [köusu](https://github.com/kousu)
+1. Mafinar Khan
+1. Renaud Grandjean-Joyeux
+1. Danial Gagne
+1. [Keefer Rourke](https://github.com/keeferrourke)
+1. [Nadia Tahiri](https://github.com/TahiriNadia)
+1. Cam Guinemer
+1. Serge Basso
+1. [Paul Gamble](https://github.com/paulywill)
+1. [Victoria Powell](https://github.com/VictoriaPowell)
+1. Nik Sieber
+1. Abbas Taher
+1. Erik Hauner
+1. Jason Bernhardt
+1. Jim Matchett
+1. Nathan Blok
+1. Tim Fenwick
+1. Yinyi Hu
+1. Roberta Voulon
+1. [Josh Baker](https://github.com/joshuabaker2)
+1. Philippe Casgrain
+1. [Marc-Antoine Parent](https://github.com/maparent)
+1. Nitesh Arora
+1. Phil Isaac
+1. Gary Graham
+1. Dhia Ayachi
+1. Dan Gale
+1. Saida Khazri
+1. Douglas Soares de Andrade
+1. [köusu](https://github.com/kousu)
 
 ---
 
@@ -206,28 +206,28 @@ We will not go to the moon (only 60 minutes), but you will do the basics so you 
 
 ### Add your name here:
 
-* François Leblanc
-* Andry Randriamoeliarivony
-* Ankit Mittal
-* Hoa Du
-* Dan Gale
-* Jonathan Deng
-* Cam Guinemer
-* Allen P. Doss
-* Darrell Aucoin
-* Usama Mostafa
-* Dilhan Tanir
-* John Harrigan
-* Nassim Tabet
-* Miti Modi
-* Asieh Harati
-* Erik Hauner
-* Elvin Cordero
-* [Ian Flores](https://github.com/ian-flores)
-* Karim Yacout
-* Sepideh Ghafouri
-* Martin Denault
-* Emmanuel Thompson
+1. François Leblanc
+1. Andry Randriamoeliarivony
+1. Ankit Mittal
+1. Hoa Du
+1. Dan Gale
+1. Jonathan Deng
+1. Cam Guinemer
+1. Allen P. Doss
+1. Darrell Aucoin
+1. Usama Mostafa
+1. Dilhan Tanir
+1. John Harrigan
+1. Nassim Tabet
+1. Miti Modi
+1. Asieh Harati
+1. Erik Hauner
+1. Elvin Cordero
+1. [Ian Flores](https://github.com/ian-flores)
+1. Karim Yacout
+1. Sepideh Ghafouri
+1. Martin Denault
+1. Emmanuel Thompson
 
 ---
 
@@ -252,47 +252,47 @@ Anyone with the knowledge of Python and web development with it would feel comfo
 
 ### Add your name here:
 
-* Ke Sun
-* Myles Braithwaite
-* Audric Schiltknecht
-* Cam Guinemer
-* Serge Basso
-* [Paul Gamble](https://github.com/paulywill)
-* [Victoria Powell](https://github.com/VictoriaPowell)
-* Nik Sieber
-* Darrell Aucoin
-* Abbas Taher
-* Iruoma Nwabuzor
-* [Kyle Connolly](https://github.com/kylcon)
-* Miti Modi
-* Erik Hauner
-* Jason Bernhardt
-* Tim Fenwick
-* [Jens Nistler](https://github.com/lociii)
-* Elvin Cordero
-* Cedric Jolly
-* [Ian Flores](https://github.com/ian-flores)
-* Yinyi Hu
-* Brad Dillon
-* Christine Gibson
-* Michael Mulley
-* [Andre Prado](https://github.com/andrecp)
-* Roberta Voulon
-* [Anarosa Paredes](https://github.com/aarose)
-* Emmanuel Thompson
-* [Andres Roget](https://github.com/aroget)
-* [Marc-Antoine Parent](https://github.com/maparent)
-* Obiamaka Agbaneje
-* Mohamed Konate
-* Alejandra Cabrera
-* Sean Casey
-* Joshua Butler
-* Vincent Lizotte
-* [Samuel Dion-Girardeau](https://github.com/samueldg)
-* Ricardo Lima
-* Saida Khazri
-* Douglas Soares de Andrade
-* Ai Onda
-* Timothée Faucon
-* [Paul Morelle](https://github.com/madprog)
+1. Ke Sun
+1. Myles Braithwaite
+1. Audric Schiltknecht
+1. Cam Guinemer
+1. Serge Basso
+1. [Paul Gamble](https://github.com/paulywill)
+1. [Victoria Powell](https://github.com/VictoriaPowell)
+1. Nik Sieber
+1. Darrell Aucoin
+1. Abbas Taher
+1. Iruoma Nwabuzor
+1. [Kyle Connolly](https://github.com/kylcon)
+1. Miti Modi
+1. Erik Hauner
+1. Jason Bernhardt
+1. Tim Fenwick
+1. [Jens Nistler](https://github.com/lociii)
+1. Elvin Cordero
+1. Cedric Jolly
+1. [Ian Flores](https://github.com/ian-flores)
+1. Yinyi Hu
+1. Brad Dillon
+1. Christine Gibson
+1. Michael Mulley
+1. [Andre Prado](https://github.com/andrecp)
+1. Roberta Voulon
+1. [Anarosa Paredes](https://github.com/aarose)
+1. Emmanuel Thompson
+1. [Andres Roget](https://github.com/aroget)
+1. [Marc-Antoine Parent](https://github.com/maparent)
+1. Obiamaka Agbaneje
+1. Mohamed Konate
+1. Alejandra Cabrera
+1. Sean Casey
+1. Joshua Butler
+1. Vincent Lizotte
+1. [Samuel Dion-Girardeau](https://github.com/samueldg)
+1. Ricardo Lima
+1. Saida Khazri
+1. Douglas Soares de Andrade
+1. Ai Onda
+1. Timothée Faucon
+1. [Paul Morelle](https://github.com/madprog)
 ---
