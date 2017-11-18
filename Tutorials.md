@@ -318,4 +318,5 @@ Anyone with the knowledge of Python and web development with it would feel comfo
 1. Alex Nastev
 1. [Ghislain Bourgeois](https://github.com/ghislainbourgeois)
 1. Éric Saulnier
+Benoit Paquet
 ---
