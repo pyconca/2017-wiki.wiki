@@ -340,4 +340,5 @@ Anyone with the knowledge of Python and web development with it would feel comfo
 1. Thomas Kearvell
 1. Alexandre Tremblay 
 1. Ankur Taxali
+1. Nicolas Leblanc
 ---
