@@ -192,6 +192,7 @@ TBD
 1. [Francis Bolduc](https://github.com/francisbolduc) 
 1. Joshua Butler
 1. Andrew Jenssen
+1. Jean-Philippe Mallette
 ---
 
 ## [Matplotlib custom tools universe](https://2017.pycon.ca/schedule/34/)
@@ -247,6 +248,7 @@ We will not go to the moon (only 60 minutes), but you will do the basics so you 
 1. Mohamed Kerbachi
 1. Ahmed Belgana
 1. [Félix Antoine Goudreault](https://github.com/fgoudreault)
+1. Jean-Philippe Mallette
 
 ---
 
@@ -322,4 +324,5 @@ Anyone with the knowledge of Python and web development with it would feel comfo
 1. Benoit Paquet
 1. [JPLemelin](https://github.com/jplemelin)
 1. [Francis Bolduc](https://github.com/francisbolduc) 
+1. Jean-Philippe Mallette
 ---
