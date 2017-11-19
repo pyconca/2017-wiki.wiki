@@ -153,7 +153,7 @@ In this tutorial we will describe our experiences with Kivy, with a focus on rap
 
 This tutorial illustrates how self-trained “citizen programmers” can employ Python to create exactly the Microservices they need and want. This empowers the stakeholders, and eases many of the cultural problems that so often bring conflict in software development work. The DSI methodology is inherently Agile, because it naturally supports the 12 Principles (without scrums, kanbans, standups, or micro-managing) DSI systems can be built so as to expose just a tiny attack surface. Disaster recovery based on immutable data storage can be engineered into each design. DSI is ideal for IoT data sources. Development of the microservices can proceed in parallel, in remote shops. Late-arriving change orders are not disruptive.
 ### Software requirements
-TBD
+None. Just bring your curiosity.
 
 ### Add your name here:
 
