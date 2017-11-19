@@ -281,7 +281,6 @@ Anyone with the knowledge of Python and web development with it would feel comfo
 
 1. Ke Sun
 1. Myles Braithwaite
-1. Audric Schiltknecht
 1. Cam Guinemer
 1. Serge Basso
 1. [Paul Gamble](https://github.com/paulywill)
