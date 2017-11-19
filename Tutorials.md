@@ -257,6 +257,7 @@ We will not go to the moon (only 60 minutes), but you will do the basics so you 
 1. Ahmed Belgana
 1. [Félix Antoine Goudreault](https://github.com/fgoudreault)
 1. Jean-Philippe Mallette
+1. Felix Archambault
 
 ---
 
