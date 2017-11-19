@@ -195,6 +195,7 @@ TBD
 1. Jean-Philippe Mallette
 1. Yanis Medjkoune
 1. Jean-Paul Fiorini
+1. Ryan Sampana
 ---
 
 ## [Matplotlib custom tools universe](https://2017.pycon.ca/schedule/34/)
@@ -327,4 +328,5 @@ Anyone with the knowledge of Python and web development with it would feel comfo
 1. [JPLemelin](https://github.com/jplemelin)
 1. [Francis Bolduc](https://github.com/francisbolduc) 
 1. Yanis Medjkoune
+1. Ryan Sampana
 ---
