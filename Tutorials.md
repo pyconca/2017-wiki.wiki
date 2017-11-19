@@ -279,7 +279,9 @@ Anyone with the knowledge of Python and web development with it would feel comfo
 * We will be installing the following libraries during the tutorial
     - Django
     - graphene-django
-* `[Optional]` This tutorial will focus on back-end API, but there will be an implementation of an accompanying SPA that leverages that API. If you wish to run it, then you'd need to have NodeJS and NPM installed. This is not required for the code-along, only if you're curious and want to do a quick run.
+* During the tutorial, please go to [this live link](https://slides.com/mafinarkhan/thinking-in-graphql-with-python/live#/) on your computer so that you can see the live slides while I can focus on writing on the board.
+* [This repository](https://github.com/code-shoily/pycon-tutorial-graphql) will be used for the demo app.
+
 
 ### Add your name here:
 
