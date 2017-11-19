@@ -343,4 +343,7 @@ Anyone with the knowledge of Python and web development with it would feel comfo
 1. Alexandre Tremblay 
 1. Ankur Taxali
 1. Nicolas Leblanc
+1. Mounir Messelmeni
+1. Jens Nistler
+1. Steffen Zieger
 ---
