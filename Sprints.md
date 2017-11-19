@@ -92,3 +92,4 @@ Project Jupyter exists to develop open-source software, open-standards, and serv
        - Interested in development of REST and other APIs, good practices in library/framework development, Machine 
          Learning, Analytics, Data Visualization.
    - Seak Pek Chhan
+   - Alejandra Cabrera
