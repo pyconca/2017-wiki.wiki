@@ -334,4 +334,5 @@ Anyone with the knowledge of Python and web development with it would feel comfo
 1. Ryan Sampana
 1. Jean-Paul Fiorini
 1. Gabriel Provencher
+1. Shaun Hamelin-Owens
 ---
