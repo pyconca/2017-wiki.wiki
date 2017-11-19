@@ -85,7 +85,6 @@ Project Jupyter exists to develop open-source software, open-standards, and serv
    - [Victoria Powell](https://github.com/VictoriaPowell)
        - Interested in working on fullstack development and learning more about open source. 
    - [Jenniffer Paniagua](https://github.com/jpaniagua07)  
-   - [Paul Pype](https://github.com/PaulPype)
    - Olesya Baranova
        - Interested in projects related to Machine Learning, REST APIs, test frameworks.
    - Tim Fenwick
