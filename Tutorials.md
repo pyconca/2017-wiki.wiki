@@ -193,6 +193,7 @@ TBD
 1. Joshua Butler
 1. Andrew Jenssen
 1. Jean-Philippe Mallette
+1. Yanis Medjkoune
 ---
 
 ## [Matplotlib custom tools universe](https://2017.pycon.ca/schedule/34/)
