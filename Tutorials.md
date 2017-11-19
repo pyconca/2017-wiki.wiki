@@ -329,4 +329,5 @@ Anyone with the knowledge of Python and web development with it would feel comfo
 1. [Francis Bolduc](https://github.com/francisbolduc) 
 1. Yanis Medjkoune
 1. Ryan Sampana
+1. Jean-Paul Fiorini
 ---
