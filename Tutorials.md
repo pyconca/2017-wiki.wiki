@@ -199,6 +199,7 @@ None. Just bring your curiosity.
 1. [Kojo Idrissa](https://github.com/kojoidrissa)
 1. Zachary Bergeron
 1. Gabriel Provencher
+1. Shaun Hamelin-Owens
 ---
 
 ## [Matplotlib custom tools universe](https://2017.pycon.ca/schedule/34/)
