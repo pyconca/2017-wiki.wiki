@@ -201,6 +201,7 @@ None. Just bring your curiosity.
 1. Gabriel Provencher
 1. Shaun Hamelin-Owens
 1. Timothée Faucon
+1. Tristan Lescut
 ---
 
 ## [Matplotlib custom tools universe](https://2017.pycon.ca/schedule/34/)
