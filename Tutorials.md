@@ -197,6 +197,7 @@ None. Just bring your curiosity.
 1. Jean-Paul Fiorini
 1. Ryan Sampana
 1. [Kojo Idrissa](https://github.com/kojoidrissa)
+1. Zachary Bergeron
 ---
 
 ## [Matplotlib custom tools universe](https://2017.pycon.ca/schedule/34/)
