@@ -318,7 +318,6 @@ Anyone with the knowledge of Python and web development with it would feel comfo
 1. Sean Casey
 1. Joshua Butler
 1. Vincent Lizotte
-1. [Samuel Dion-Girardeau](https://github.com/samueldg)
 1. Ricardo Lima
 1. Saida Khazri
 1. Douglas Soares de Andrade
@@ -327,7 +326,6 @@ Anyone with the knowledge of Python and web development with it would feel comfo
 1. [Paul Morelle](https://github.com/madprog)
 1. Gary Graham
 1. Mohamed Kerbachi
-1. Alex Nastev
 1. [Ghislain Bourgeois](https://github.com/ghislainbourgeois)
 1. Éric Saulnier
 1. Benoit Paquet
