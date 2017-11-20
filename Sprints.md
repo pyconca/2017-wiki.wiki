@@ -4,6 +4,9 @@ PyCon Canada Development Sprints is a day of intensive learning and development 
 
 PyCon Canada provides the space and infrastructure (network, power, tables & chairs); you bring your skills, humanity, and brainpower (oh! and don't forget your computer).
 
+* location: UQAM Chaufferie du Pavillon Coeur des sciences, room CO-R700 (175 Avenue du Président-Kennedy).
+* date and time: 20-21 November. 9:00am - 6:00pm
+
 Enter your sprint here:
 
 - include links to your project
