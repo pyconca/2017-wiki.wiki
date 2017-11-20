@@ -92,3 +92,4 @@ Project Jupyter exists to develop open-source software, open-standards, and serv
          Learning, Analytics, Data Visualization.
    - Seak Pek Chhan
    - Alejandra Cabrera
+   - [Chris Fournier](https://github.com/cfournie)
